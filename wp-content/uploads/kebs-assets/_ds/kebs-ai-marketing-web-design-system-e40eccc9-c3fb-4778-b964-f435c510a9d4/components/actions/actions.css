@@ -1,0 +1,49 @@
+.kebs-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:1px solid transparent;border-radius:var(--radius-control);font-family:var(--font-body);font-weight:600;font-size:0.9375rem;line-height:1;letter-spacing:-0.005em;text-decoration:none;white-space:nowrap;cursor:pointer;user-select:none;transition:background-color var(--dur-control) var(--ease-out),color var(--dur-control) var(--ease-out),border-color var(--dur-control) var(--ease-out),box-shadow var(--dur-control) var(--ease-out),transform var(--dur-fast) var(--ease-out)}
+.kebs-btn:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.kebs-btn:active:not(:disabled):not([aria-disabled]){transform:translateY(1px)}
+.kebs-btn__end{transition:transform var(--dur-control) var(--ease-out)}
+.kebs-btn:hover .kebs-btn__end{transform:translateX(2px)}
+.kebs-btn--sm{min-height:36px;padding:0 14px;font-size:0.875rem;gap:6px}
+.kebs-btn--lg{min-height:52px;padding:0 26px;font-size:1rem;gap:10px}
+.kebs-btn--full{width:100%}
+.kebs-btn--primary{background:var(--action-primary);color:var(--text-on-primary);box-shadow:0 1px 2px rgba(15,42,48,.12),inset 0 1px 0 rgba(255,255,255,.12)}
+.kebs-btn--primary:hover{background:var(--action-primary-hover);color:var(--text-on-primary)}
+.kebs-btn--primary:active{background:var(--action-primary-pressed)}
+.kebs-btn--secondary{background:var(--action-secondary-bg);color:var(--text-strong);border-color:var(--border-strong)}
+.kebs-btn--secondary:hover{background:var(--action-secondary-hover);border-color:#A7B9BC;color:var(--text-strong)}
+.kebs-btn--secondary:active{background:var(--surface-sunken)}
+.kebs-btn--text{background:transparent;color:var(--text-link);padding-inline:10px}
+.kebs-btn--text:hover{background:var(--surface-selected);color:var(--text-link-hover)}
+.kebs-btn--text:active{background:var(--kebs-primary-tint-strong)}
+.kebs-btn--inverse{background:#FFFFFF;color:var(--kebs-ink)}
+.kebs-btn--inverse:hover{background:var(--accent-on-dark);color:var(--kebs-ink)}
+.kebs-btn--inverse:focus-visible{box-shadow:var(--focus-ring-on-dark)}
+.kebs-btn:disabled,.kebs-btn[aria-disabled]{background:var(--surface-disabled);color:var(--text-disabled);border-color:transparent;box-shadow:none;cursor:not-allowed}
+.kebs-btn--text:disabled{background:transparent}
+
+.kebs-iconbtn{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid transparent;border-radius:var(--radius-control);background:transparent;color:var(--text-strong);cursor:pointer;text-decoration:none;transition:background-color var(--dur-control) var(--ease-out),border-color var(--dur-control) var(--ease-out),color var(--dur-control) var(--ease-out),transform var(--dur-fast) var(--ease-out)}
+.kebs-iconbtn--sm{width:36px;height:36px}
+.kebs-iconbtn:focus-visible{outline:none;box-shadow:var(--focus-ring)}
+.kebs-iconbtn:active:not(:disabled){transform:translateY(1px)}
+.kebs-iconbtn--secondary{background:var(--surface-card);border-color:var(--border-strong)}
+.kebs-iconbtn--secondary:hover{background:var(--action-secondary-hover);border-color:#A7B9BC}
+.kebs-iconbtn--ghost:hover{background:rgba(15,42,48,.06)}
+.kebs-iconbtn--primary{background:var(--action-primary);color:#fff}
+.kebs-iconbtn--primary:hover{background:var(--action-primary-hover)}
+.kebs-iconbtn--inverse{color:#fff;border-color:var(--border-on-dark)}
+.kebs-iconbtn--inverse:hover{background:var(--surface-dark-raised)}
+.kebs-iconbtn--inverse:focus-visible{box-shadow:var(--focus-ring-on-dark)}
+.kebs-iconbtn:disabled{color:var(--text-disabled);background:var(--surface-disabled);border-color:transparent;cursor:not-allowed}
+
+.kebs-link{color:var(--text-link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:var(--kebs-primary-underline);border-radius:3px;transition:color var(--dur-control) var(--ease-out),text-decoration-color var(--dur-control) var(--ease-out)}
+.kebs-link:hover{color:var(--text-link-hover);text-decoration-color:currentColor}
+.kebs-link:focus-visible{outline:2px solid var(--focus-color);outline-offset:2px}
+.kebs-link--standalone{display:inline-flex;align-items:center;gap:6px;font-weight:600;text-decoration-color:transparent}
+.kebs-link--standalone:hover{text-decoration-color:currentColor}
+.kebs-link__arrow{transition:transform var(--dur-control) var(--ease-out)}
+.kebs-link--standalone:hover .kebs-link__arrow{transform:translateX(2px)}
+.kebs-link--muted{color:var(--text-muted);text-decoration-color:rgba(83,111,118,.4)}
+.kebs-link--muted:hover{color:var(--text-strong)}
+.kebs-link--inverse{color:#FFFFFF;text-decoration-color:rgba(255,255,255,.45)}
+.kebs-link--inverse:hover{color:var(--accent-on-dark);text-decoration-color:currentColor}
+.kebs-link--inverse:focus-visible{outline-color:var(--focus-color-on-dark)}

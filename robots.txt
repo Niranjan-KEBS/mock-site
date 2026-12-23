@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://niranjan-kebs.github.io/sitemap.xml

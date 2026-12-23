@@ -1,0 +1,21 @@
+/* KEBS.AI motion tokens. Smooth ease-out, short durations, reduced-motion aware. */
+:root{
+--ease-out:cubic-bezier(0.22,1,0.36,1); /* @kind other */
+--ease-in-out:cubic-bezier(0.65,0,0.35,1); /* @kind other */
+--dur-fast:160ms; /* @kind other */
+--dur-control:200ms; /* @kind other */
+--dur-panel:280ms; /* @kind other */
+--dur-reveal:420ms; /* @kind other */
+--stagger:50ms; /* @kind other */
+--reveal-distance:12px; /* @kind spacing */
+}
+@media (prefers-reduced-motion:reduce){
+:root{
+--dur-fast:1ms; /* @kind other */
+--dur-control:1ms; /* @kind other */
+--dur-panel:1ms; /* @kind other */
+--dur-reveal:1ms; /* @kind other */
+--stagger:0ms; /* @kind other */
+--reveal-distance:0px; /* @kind spacing */
+}
+}

@@ -1,0 +1,245 @@
+# KEBS.AI
+
+> KEBS.AI makes AI-native Professional Services Automation (PSA) software for professional services firms such as IT services, consulting and implementation teams. Deals, staffing, projects, time and billing live in one place, so leaders can follow margin from the first quote to the final invoice. Founded in 2018, headquartered in Dallas, Texas.
+
+## Product
+- [Platform overview](https://niranjan-kebs.github.io/platform/): How the KEBS.AI modules connect: CRM, resource management, project management, timesheets, project financials and Kaïs on one record, with the handoffs between them.
+- [CRM for professional services](https://niranjan-kebs.github.io/crm/): KEBS.AI CRM: opportunities with stage gates and weighted forecast, milestone-based quotes with live margin, negotiation tracking, rule-driven approvals and a direct handoff to staffing and delivery.
+- [Resource management for services firms](https://niranjan-kebs.github.io/resource-management/): KEBS.AI resource management: demand from quotes, decisions due queue, Kaïs candidate matching, capacity guardrails, people and project timelines, conflict detection, bench and staffing risk.
+- [Project management for services delivery](https://niranjan-kebs.github.io/projects/): KEBS.AI project management: governed health statement, phase progress, planning board and task list, allocation from quote to employee, cap control and a Kaïs governance copilot.
+- [Timesheets with revenue assurance](https://niranjan-kebs.github.io/timesheets/): KEBS.AI timesheets: weekly grid, daily timeline and planner entry; contract-driven billable classification; approvals ranked by revenue at risk; smart review; revenue readiness and period close board.
+- [Project financials and invoicing](https://niranjan-kebs.github.io/financials/): KEBS.AI project financials: forecast bridge, cap control, automatic monthly close, revenue recognition by commercial model, billing eligibility, invoice editor with pre-send checks, corrections for closed months and ERP posting.
+- [Expense management](https://niranjan-kebs.github.io/expenses/): Capture receipts in seconds, check every claim against your travel policy, and bill client expenses on the next invoice.
+- [Kaïs and the Executive Workspace](https://niranjan-kebs.github.io/kais/): Kaïs: executive measures against plan and last review, change narration, evidence-grounded answers with citations and confidence, decision recommendations with authority tiers, and outcome tracking.
+- [Integrations](https://niranjan-kebs.github.io/integrations/): KEBS.AI integrations: Salesforce, HubSpot and Microsoft Dynamics 365 Sales; BambooHR, Workday HCM and SAP SuccessFactors; Microsoft Entra ID single sign-on; Stripe and Razorpay payments; QuickBooks, Sage Intacct, Zoho Books and Tally; Google Calendar, Microsoft 365, Google Meet and iCalendar; Jira, Azure DevOps and monday.com; Microsoft Teams and Slack; Zapier, and AI assistants through MCP.
+- [Kaïs AI agents](https://niranjan-kebs.github.io/kais/agents/): Kaïs sends each request to a specialist agent for timesheets, expenses, leave, resources, approvals and revenue. Agents prepare the work; people approve it.
+- [Work apps](https://niranjan-kebs.github.io/work-apps/): My approvals, CTAs, Quick collaboration, Notifications, My Planner, People, Role management and Settings in KEBS.AI. Kaïs prepares the work; people decide.
+
+## Solutions
+- [Leadership](https://niranjan-kebs.github.io/solutions/leadership/): KEBS.AI for leadership (CEOs, CFOs and COOs): measures compared with your last review, drivers ranked, evidence cited and decisions queued for the role that holds the authority.
+- [Operations](https://niranjan-kebs.github.io/solutions/operations/): KEBS.AI for PS operations leaders and PMO: one record from quote to billed revenue, governed handoffs between sales, resourcing, delivery and finance.
+- [Project management](https://niranjan-kebs.github.io/solutions/project-management/): KEBS.AI for project and delivery managers: plans and boards beside the commercial ceiling, allocation from quote to employee, Kaïs governance copilot and forecast bridge.
+- [Resource management](https://niranjan-kebs.github.io/solutions/resource-management/): KEBS.AI for resource managers and practice leads: demand from quotes, decisions due, candidate matching, capacity guardrails, conflicts, bench and staffing risk.
+- [Finance](https://niranjan-kebs.github.io/solutions/finance/): KEBS.AI for finance and commercial teams: quote approvals and margin floors, revenue readiness, automatic monthly close, recognition by commercial model, pre-send invoice checks and ERP posting.
+
+## Industries
+- [PSA software for IT services firms](https://niranjan-kebs.github.io/industries/it-services/): Connect opportunities, staffing, timesheets and billing in one PSA. See the margin on every quote line, from deal to invoice. Start a 14-day free trial.
+- [PSA software for consulting firms](https://niranjan-kebs.github.io/industries/consulting/): Price engagements with their margin, staff them from the pipeline and close each month with numbers partners trust. Start a 14-day free trial.
+- [PSA software for digital services firms](https://niranjan-kebs.github.io/industries/digital-services/): Quote pods, sprints and fixed-scope work with their margin, staff squads by skill and run delivery in one PSA. Start a 14-day free trial.
+- [Project software for engineering firms](https://niranjan-kebs.github.io/industries/engineering/): Track budget, effort and revenue by milestone. Staff each phase with the right specialist and invoice milestones on time. Start a 14-day free trial.
+
+## Compare
+- [KEBS.AI vs Scoro: compare revenue close, approvals, staffing](https://niranjan-kebs.github.io/compare/kebs-vs-scoro/): Compare KEBS.AI and Scoro. See which PSA recognizes revenue, closes the month, runs quote approval rules and previews margin before you staff.
+- [KEBS.AI vs BigTime: compare capacity, staffing and billing](https://niranjan-kebs.github.io/compare/kebs-vs-bigtime/): Compare KEBS.AI and BigTime. See weekly capacity with leave, ranked candidates for open roles, approvals in one inbox and invoice drafts from each close.
+- [KEBS.AI vs Rocketlane: compare CRM, quotes and revenue](https://niranjan-kebs.github.io/compare/kebs-vs-rocketlane/): Compare KEBS.AI and Rocketlane. KEBS.AI sells, prices, staffs and recognizes revenue in one system. Rocketlane relies on your CRM for deals and quotes.
+- [KEBS.AI vs Certinia: PSA without a Salesforce org](https://niranjan-kebs.github.io/compare/kebs-vs-certinia/): Compare KEBS.AI and Certinia PSA. KEBS.AI runs CRM, quotes, staffing and month close without a Salesforce org, and you can try it free before you buy.
+
+## Company
+- [KEBS.AI — Connected Professional Services Automation](https://niranjan-kebs.github.io/): KEBS.AI is AI-native PSA software for services firms. It connects quotes, staffing, time and billing in one record, so Kaïs can show each revenue leak and the person who should fix it before the month closes.
+- [Pricing](https://niranjan-kebs.github.io/pricing/): KEBS.AI PSA software pricing in USD: Launch, Scale and Command plans per user, with Kaïs included, about 17% off with annual billing, and Enterprise pricing through sales.
+- [About KEBS.AI](https://niranjan-kebs.github.io/about/): KEBS.AI makes AI-native software for professional services firms. Deals, staffing, projects, time and billing in one place. Founded in 2018, headquartered in Dallas, Texas. The page introduces the founders.
+- [Contact](https://niranjan-kebs.github.io/contact/): Contact the KEBS.AI sales team at sales@kebs.ai, or request a product demo.
+- [Book a demo](https://niranjan-kebs.github.io/demo/): Request a KEBS.AI demo. Tell us your role and the modules you want to see; we will follow up to schedule a walkthrough.
+
+## Resources
+- [Blogs: insights for professional services teams](https://niranjan-kebs.github.io/blogs/): Thought leadership, insights, and stories from KEBS.AI on Professional Services Automation (PSA), resource management, project delivery, finance and AI.
+- [The KEBS.AI Podcast – PSA Decoded](https://niranjan-kebs.github.io/podcast/): PSA Decoded by KEBS.AI: Brian and Ava on Professional Services Automation, utilization, billing models, forecasting, AI in services and choosing a PSA platform.
+- [Customer stories](https://niranjan-kebs.github.io/customer-stories/): How professional services firms use KEBS.AI to connect deals, staffing, projects, time and billing in one place.
+- [Stellium: order-to-cash automation](https://niranjan-kebs.github.io/stelliums-kebs-automation-order-to-cash-revolution/): How Stellium automated its order-to-cash process with KEBS.AI.
+- [Zifo: people management](https://niranjan-kebs.github.io/zifos-kebs-transformation-people-management-mastery/): How Zifo improved people management with KEBS.AI.
+- [Security](https://niranjan-kebs.github.io/security/): How KEBS.AI protects customer data: ISO/IEC 27001, data separation, role-based access, Kaïs safeguards, and how to report a security issue.
+- [Trust Center](https://niranjan-kebs.github.io/trust-center/): How KEBS.AI protects customer data: SOC 2 Type 2 report, ISO 27001 certification and GDPR, plus the security, privacy and legal policies.
+- [Revenue Leakage Assessment](https://niranjan-kebs.github.io/revenue-leakage-assessment/): Answer 15 questions on utilization, time, delivery, billing and collections. See your Risk Score and annual exposure estimate against the SPI Research benchmark, and get the full PDF report by email.
+- [Help Center](https://niranjan-kebs.github.io/help-center/): Step-by-step KEBS.AI guides for each stage from lead to revenue, plus how features work, business settings, reports and fixes for common problems.
+
+## Blog
+- [Agile vs Waterfall for IT Services: How to Choose](https://niranjan-kebs.github.io/agile-vs-waterfall-it-services/): Agile and Waterfall suit different kinds of IT services work. See how to choose, how each fits commercial models and how to track margin either way.
+- [AI Agents for Timesheets, Expenses and Approvals](https://niranjan-kebs.github.io/ai-agents-timesheets-expenses-approvals/): Timesheets, expense claims and approvals take time every week. See how AI agents cut that admin for employees and managers while keeping policy in place.
+- [How AI Is Changing Services Operations in 2027](https://niranjan-kebs.github.io/ai-in-professional-services-operations-2027/): AI is moving from writing help to working inside services operations. See where it changes sales, delivery, resourcing and finance in 2027.
+- [How AI Predicts and Prevents Project Delivery Problems](https://niranjan-kebs.github.io/ai-predict-project-delivery-problems/): Project problems show up in the data weeks before the status report turns red. See which signals AI reads and how delivery leaders can act earlier.
+- [Connected Project, Resource and Financial Management](https://niranjan-kebs.github.io/connected-project-resource-financial-management/): When projects, resources and finance run in separate tools, leaders spend their time reconciling. See what changes when all three share one data model.
+- [The Evolution of PSA Software](https://niranjan-kebs.github.io/evolution-of-psa-software/): PSA software began as project and time tracking. See how it grew into a connected revenue chain, and why business intelligence is the next stage.
+- [7 Financial Metrics for Services CEOs](https://niranjan-kebs.github.io/financial-metrics-professional-services-ceo/): Seven measures tell a services CEO how healthy the business is. See what each one means, how often to review it and how to read them together.
+- [The Future of PSA: Why It Must Become AI-First](https://niranjan-kebs.github.io/future-of-psa-ai-first/): Traditional PSA records what happened. AI-first PSA predicts delays, revenue leakage and margin risk, then recommends the next step. Here’s what changes.
+- [Governing AI Agents in Professional Services](https://niranjan-kebs.github.io/governing-ai-agents-professional-services/): AI agents can read, prepare and act on business data. See the controls CIOs and CTOs need: authority tiers, approvals, data isolation and audit trails.
+- [Revenue Leakage in IT Services: Where Your Money Goes](https://niranjan-kebs.github.io/hidden-revenue-leakage-it-services/): IT services firms lose about 4.5% of revenue they’ve already earned. See the most common leaks across selling, delivery and billing, and how to stop them.
+- [How to Improve Resource Utilisation Without Hiring](https://niranjan-kebs.github.io/improve-resource-utilisation-without-hiring/): Utilisation hit a record low in 2025. See six practical ways COOs and resource managers can raise billable utilisation with the team they already have.
+- [Month-End Close in Professional Services: Close Faster](https://niranjan-kebs.github.io/month-end-close-professional-services/): Month-end close in services firms drags because of late timesheets and manual revenue rules. See how finance teams can close faster with fewer corrections.
+- [Project Profitability vs Revenue Growth](https://niranjan-kebs.github.io/project-profitability-vs-revenue-growth/): Revenue can grow while profit stalls. See five reasons it happens in services firms and the margin measures CFOs should track by project and quote line.
+- [Revenue Forecasting in IT Services: Beyond Spreadsheets](https://niranjan-kebs.github.io/revenue-forecasting-it-services/): Most services forecasts are built in spreadsheets from manager estimates. See how to forecast from backlog, pipeline and actual delivery data instead.
+- [From Timesheets to Business Intelligence](https://niranjan-kebs.github.io/timesheets-to-business-intelligence/): Timesheets are the most detailed record of how a services firm earns money. See how to turn time data into margin, utilisation and pricing insight.
+- [The True Cost of Poor Resource Allocation](https://niranjan-kebs.github.io/true-cost-of-poor-resource-allocation/): Poor allocation costs more than bench time. See the hidden costs of putting the wrong people on the wrong projects, and how resource managers can measure them.
+- [Why IT Projects Lose Profitability Before Delivery Ends](https://niranjan-kebs.github.io/why-it-projects-lose-profitability/): Most IT projects lose margin in small steps long before go-live. See where profit slips during delivery and how delivery heads and CFOs can catch it early.
+- [Why Traditional PSA Software Is No Longer Enough](https://niranjan-kebs.github.io/why-traditional-psa-is-not-enough/): Spreadsheets, month-end surprises and disputed margins are signs your PSA has fallen behind. See what modern IT services firms need from PSA software.
+
+## Help Center
+- [Help Center](https://niranjan-kebs.github.io/help-center/): Step-by-step KEBS.AI guides for each stage from lead to revenue, how features work, business settings, reports and fixes for common problems.
+- [Bill: Billing and invoices](https://niranjan-kebs.github.io/help-center/bill/): Invoice approved work and follow what has been paid.
+- [Bill a milestone](https://niranjan-kebs.github.io/help-center/bill/bill-a-milestone/): Invoice a fixed-bid milestone when it is accepted.
+- [Billing models by project type](https://niranjan-kebs.github.io/help-center/bill/concept-billing-models-by-project-type/): Time and materials bills approved hours at the bill rate, capped or uncapped. Fixed bid bills milestones or a schedule. Fixed capacity bills a block of hours with overage. Retainer and subscription bill on a schedule and track consumption.
+- [Invoices and credit notes](https://niranjan-kebs.github.io/help-center/bill/concept-invoices-and-credit-notes/): An invoice is built from billable lines: approved time, milestones, fixed fees, expenses and license lines. Its number follows the format in your settings and it can require approval.
+- [Ready to bill, unbilled and WIP](https://niranjan-kebs.github.io/help-center/bill/concept-ready-to-bill-unbilled-and-wip/): Ready to bill is approved work that has not been invoiced. Unbilled work older than the aging threshold is flagged. WIP is work done but not yet billable, for example time awaiting approval.
+- [Create an invoice](https://niranjan-kebs.github.io/help-center/bill/create-an-invoice/): Bill the customer for work on a project.
+- [I cannot issue the invoice](https://niranjan-kebs.github.io/help-center/bill/fix-i-cannot-issue-the-invoice/)
+- [Why is a line missing from the invoice?](https://niranjan-kebs.github.io/help-center/bill/fix-why-is-a-line-missing-from-the-invoice/)
+- [Why is advance billing not available?](https://niranjan-kebs.github.io/help-center/bill/fix-why-is-advance-billing-not-available/)
+- [Raise a credit note](https://niranjan-kebs.github.io/help-center/bill/raise-a-credit-note/): Reduce an invoice that was sent.
+- [Record a receipt](https://niranjan-kebs.github.io/help-center/bill/record-a-receipt/): Mark an invoice as paid.
+- [Review unbilled work](https://niranjan-kebs.github.io/help-center/bill/review-unbilled-work/): See revenue that is recognized but not invoiced.
+- [Set up billing on a project](https://niranjan-kebs.github.io/help-center/bill/set-up-billing-on-a-project/): Select how the project will invoice.
+- [How a deal becomes revenue](https://niranjan-kebs.github.io/help-center/flow/): The whole flow, in order, with a link to the guide for each step.
+- [Integrations](https://niranjan-kebs.github.io/help-center/integrations/): Connections to your HRMS, CRM and finance systems.
+- [Kaïs](https://niranjan-kebs.github.io/help-center/kais/): Ask questions, get recommendations, and let the agents do the routine work.
+- [Ask Kaïs a question](https://niranjan-kebs.github.io/help-center/kais/ask-kais-a-question/): Ask about your KEBS.AI data in plain language.
+- [Agents and what they may act on](https://niranjan-kebs.github.io/help-center/kais/concept-agents-and-what-they-may-act-on/): Each agent has a level of authority: read only, draft for you, act with your approval, or act on its own within limits your administrator sets. Anything that moves money, changes a booking or posts to a closed period always needs a person to confirm.
+- [Privacy and guardrails](https://niranjan-kebs.github.io/help-center/kais/concept-privacy-and-guardrails/): Kaïs sees only what your role can see. Sensitive data such as cost rates and personal details is masked unless your role allows it. Blocked requests are logged for the governance lead.
+- [What Kaïs can do](https://niranjan-kebs.github.io/help-center/kais/concept-what-kais-can-do/): Kaïs answers questions from your KEBS.AI data: pipeline, projects, people, time, billing and revenue. Each answer shows the figures and records it used, and a confidence line that separates facts it read from links it inferred.
+- [Why did Kaïs refuse to answer?](https://niranjan-kebs.github.io/help-center/kais/fix-why-did-kais-refuse-to-answer/)
+- [Why is the answer marked low confidence?](https://niranjan-kebs.github.io/help-center/kais/fix-why-is-the-answer-marked-low-confidence/)
+- [Use the Approval assistant](https://niranjan-kebs.github.io/help-center/kais/use-the-approval-assistant/): Approve, delegate and set approval rules by chat.
+- [Use the BI agent](https://niranjan-kebs.github.io/help-center/kais/use-the-bi-agent/): Build a report from a question.
+- [Use the Expense assistant](https://niranjan-kebs.github.io/help-center/kais/use-the-expense-assistant/): Create an expense claim from a receipt.
+- [Use the Leave assistant](https://niranjan-kebs.github.io/help-center/kais/use-the-leave-assistant/): Request leave and check your balance.
+- [Use the Project agent](https://niranjan-kebs.github.io/help-center/kais/use-the-project-agent/): Draft status updates and spot risk.
+- [Use the RMG agent](https://niranjan-kebs.github.io/help-center/kais/use-the-rmg-agent/): Fill a demand with suggested people.
+- [Use the Timesheet assistant](https://niranjan-kebs.github.io/help-center/kais/use-the-timesheet-assistant/): Log and submit hours by chat.
+- [People management](https://niranjan-kebs.github.io/help-center/people/): Employee records, the joining-to-exit lifecycle, HRMS sync, skills and outside users.
+- [Add an employee](https://niranjan-kebs.github.io/help-center/people/add-an-employee/): Create a person before or at joining.
+- [Employee lifecycle](https://niranjan-kebs.github.io/help-center/people/concept-employee-lifecycle/): Pre-joining, joining, probation, active, changes (grade, cost, manager, transfer), notice, exit and rehire. Each step has tasks and an owner, and can be synced from your HRMS.
+- [HRMS sync](https://niranjan-kebs.github.io/help-center/people/concept-hrms-sync/): People can be created and updated from your HRMS. Fields owned by the HRMS are read-only in KEBS.AI. Sync exceptions are listed for the HR administrator.
+- [Outside users](https://niranjan-kebs.github.io/help-center/people/concept-outside-users/): Customers, partners, vendors, external consultants and auditors can be given access to a workspace, limited to assigned accounts and projects.
+- [Confirm joining and activate](https://niranjan-kebs.github.io/help-center/people/confirm-joining-and-activate/): Move a pre-joiner to active.
+- [Why is a field read-only?](https://niranjan-kebs.github.io/help-center/people/fix-why-is-a-field-read-only/)
+- [Why is a person not a resource?](https://niranjan-kebs.github.io/help-center/people/fix-why-is-a-person-not-a-resource/)
+- [Give an outside user access](https://niranjan-kebs.github.io/help-center/people/give-an-outside-user-access/): Let a customer or partner see their projects.
+- [Record an employee change](https://niranjan-kebs.github.io/help-center/people/record-an-employee-change/): Change grade, cost, manager or department.
+- [Run an exit](https://niranjan-kebs.github.io/help-center/people/run-an-exit/): Take a person through notice to exit.
+- [Update skills and certifications](https://niranjan-kebs.github.io/help-center/people/update-skills-and-certifications/): Keep the profile that fit checks use.
+- [Plan: Projects](https://niranjan-kebs.github.io/help-center/plan/): Turn the approved quote into a project with a budget, a plan, a billing setup and a delivery team.
+- [Close a project](https://niranjan-kebs.github.io/help-center/plan/close-a-project/): Close a project when the work is complete, or cancel it when the work stops.
+- [Budget, baseline and forecast](https://niranjan-kebs.github.io/help-center/plan/concept-budget-baseline-and-forecast/): The budget is what the quote promised: hours and cost per role, plus non-manpower lines. The baseline is the budget frozen at approval.
+- [Project status and stage checklists](https://niranjan-kebs.github.io/help-center/plan/concept-project-status-and-stage-checklists/): A project moves through statuses from Draft to Closed. Each status change can require a checklist, mandatory fields, documents and an approval, set per classification and commercial type by your administrator.
+- [Project types and what they decide](https://niranjan-kebs.github.io/help-center/plan/concept-project-types-and-what-they-decide/): The project type sets how the project earns revenue and bills: Time and materials, Fixed bid, Fixed capacity, Retainer, Subscription or Internal.
+- [The four ways a project starts](https://niranjan-kebs.github.io/help-center/plan/concept-the-four-ways-a-project-starts/): From a won quote: the usual path. The quote becomes the budget and the positions become staffing demand.
+- [The nine steps of project creation](https://niranjan-kebs.github.io/help-center/plan/concept-the-nine-steps-of-project-creation/): Classification, Project setup, Budget, Staffing strategy, Allocation and demand, Delivery plan, Forecast, Billing configuration, Review and approval.
+- [Create a project from a won quote](https://niranjan-kebs.github.io/help-center/plan/create-a-project-from-a-won-quote/): Open a project with the account, dates and budget already filled in from the won quote.
+- [Create a project without an opportunity](https://niranjan-kebs.github.io/help-center/plan/create-a-project-without-an-opportunity/): Start a direct customer project and build its budget yourself.
+- [Create an internal project](https://niranjan-kebs.github.io/help-center/plan/create-an-internal-project/): Track the cost of work that you do for your own company.
+- [I cannot change the project type](https://niranjan-kebs.github.io/help-center/plan/fix-i-cannot-change-the-project-type/)
+- [Where did my project go?](https://niranjan-kebs.github.io/help-center/plan/fix-where-did-my-project-go/)
+- [Why is the status change blocked?](https://niranjan-kebs.github.io/help-center/plan/fix-why-is-the-status-change-blocked/)
+- [Merge an early-start project at the win](https://niranjan-kebs.github.io/help-center/plan/merge-an-early-start-project-at-the-win/): Combine the work done before the win with the full project.
+- [Move a project to the next status](https://niranjan-kebs.github.io/help-center/plan/move-a-project-to-the-next-status/): Put a project on hold, resume it, close it or cancel it.
+- [Plan work on the Plan tab](https://niranjan-kebs.github.io/help-center/plan/plan-work-on-the-plan-tab/): Build the delivery plan of a project with phases and tasks.
+- [Record a scope change](https://niranjan-kebs.github.io/help-center/plan/record-a-scope-change/): Record a change that the customer agreed, and send it for approval.
+- [Recognize: Revenue and period close](https://niranjan-kebs.github.io/help-center/recognize/): Recognize revenue, keep the forecast honest and close the month.
+- [Close a period](https://niranjan-kebs.github.io/help-center/recognize/close-a-period/): Lock the month.
+- [Forecasting](https://niranjan-kebs.github.io/help-center/recognize/concept-forecasting/): The forecast is actuals to date plus the estimate to complete. It can be built automatically from allocations and the plan, or entered by hand per month.
+- [How revenue is recognized by project type](https://niranjan-kebs.github.io/help-center/recognize/concept-how-revenue-is-recognized-by-project-type/): Time and materials recognizes approved billable hours at the bill rate. Fixed bid recognizes by progress: effort percentage (EAC), cost to cost, milestone percentage, manual percentage, time-based or allocation percentage, as set on the project.
+- [Period close](https://niranjan-kebs.github.io/help-center/recognize/concept-period-close/): At month end, Finance locks the period: timesheets approved, expenses and license feeds loaded, fixed-bid progress confirmed, forecast submitted, prior-period adjustments approved, exchange rates loaded.
+- [Revenue, billing and the difference](https://niranjan-kebs.github.io/help-center/recognize/concept-revenue-billing-and-the-difference/): Revenue follows the work done. Billing follows the invoice schedule. In any month they differ.
+- [Can I reopen a closed period?](https://niranjan-kebs.github.io/help-center/recognize/fix-can-i-reopen-a-closed-period/)
+- [Revenue does not match what we billed](https://niranjan-kebs.github.io/help-center/recognize/fix-revenue-does-not-match-what-we-billed/)
+- [Why did revenue change after the month closed?](https://niranjan-kebs.github.io/help-center/recognize/fix-why-did-revenue-change-after-the-month-closed/)
+- [Post a correction after close](https://niranjan-kebs.github.io/help-center/recognize/post-a-correction-after-close/): Correct a closed month without opening it.
+- [Post a revenue adjustment](https://niranjan-kebs.github.io/help-center/recognize/post-a-revenue-adjustment/): Correct recognized revenue with an audit trail.
+- [Review the project revenue for the month](https://niranjan-kebs.github.io/help-center/recognize/review-the-project-revenue-for-the-month/): See what the project recognized, month by month.
+- [Set the recognition method on a project](https://niranjan-kebs.github.io/help-center/recognize/set-the-recognition-method-on-a-project/): Select how a fixed-bid project earns revenue.
+- [Update the revenue forecast](https://niranjan-kebs.github.io/help-center/recognize/update-the-revenue-forecast/): Add the hours that you expect but have not allocated.
+- [Reference](https://niranjan-kebs.github.io/help-center/reference/): Definitions and tables you will come back to.
+- [Glossary](https://niranjan-kebs.github.io/help-center/reference/concept-glossary/): Account: a company you sell to. Allocation: a booking of a person to a project. Bench: a billable-eligible person below 50% utilization for 14 continuous working days. Check gate: a rule that must pass before a stage changes. Commercial type: T&M uncapped, T&M capped, Fixed bid, Hybrid or Internal. Demand: a resource request. EAC: estimate at completion. Early start: a project begun before the win. Hard booking: a committed allocation. Opportunity: a possible deal. Period close: locking a month. Position: a line on a quote. Project type: T&M, Fixed bid, Fixed capacity, Retainer, Subscription or Internal. Rate card: priced roles. Soft booking: a tentative allocation. Utilization: approved hours against available hours.
+- [KPI definitions](https://niranjan-kebs.github.io/help-center/reference/concept-kpi-definitions/): Margin: recognized revenue minus cost, as a percentage of revenue. Billing: invoiced amount in the period. DSO: days sales outstanding. Accrual dependency: accrued revenue as a share of recognized revenue. Revenue gap: target minus forecast. Forecast accuracy: one minus the absolute error of last month’s forecast. Revenue at risk: forecast revenue on projects flagged at risk. Net revenue retention: this year’s revenue from last year’s customers over last year’s revenue.
+- [Roles and what they can do](https://niranjan-kebs.github.io/help-center/reference/concept-roles-and-what-they-can-do/): Employee: own timesheet, leave and expenses. Project manager: projects, plans, demand, team approvals. Resource manager: demand, bookings, capacity. Finance: billing, revenue, period close. HR administrator: people and lifecycle. System administrator: settings, roles and access. External users: assigned records only.
+- [What’s new](https://niranjan-kebs.github.io/help-center/reference/concept-whats-new/): Release notes are published here with each version. The current design is version 3.0.
+- [Reports](https://niranjan-kebs.github.io/help-center/reports/): 127 reports across every module, plus the Control Tower.
+- [Build a pivot](https://niranjan-kebs.github.io/help-center/reports/build-a-pivot/): Cross-tab a dataset by two dimensions.
+- [Report types](https://niranjan-kebs.github.io/help-center/reports/concept-report-types/): Overview: the module at a glance, with KPIs and trends. Register: one row per record, filterable and exportable. Transaction: one row per event or line. Pivot: cross-tab by two dimensions. Analysis: a question answered with charts and a table.
+- [Who can see a report](https://niranjan-kebs.github.io/help-center/reports/concept-who-can-see-a-report/): Each report has an audience. Your role decides which reports appear and which columns are masked, for example cost rates and compensation. Access checks are logged.
+- [Export a report](https://niranjan-kebs.github.io/help-center/reports/export-a-report/): Take the data into a spreadsheet.
+- [Find and run a report](https://niranjan-kebs.github.io/help-center/reports/find-and-run-a-report/): Open a report and filter it.
+- [Why is a column masked?](https://niranjan-kebs.github.io/help-center/reports/fix-why-is-a-column-masked/)
+- [Sell: CRM and quotes](https://niranjan-kebs.github.io/help-center/sell/): Win the work. Qualify leads, run opportunities through their stages and send an approved quote.
+- [Add an account and its contacts](https://niranjan-kebs.github.io/help-center/sell/add-an-account-and-its-contacts/): Set up a company that you sell to and the people that you work with there.
+- [Build a quote from a rate card](https://niranjan-kebs.github.io/help-center/sell/build-a-quote-from-a-rate-card/): Price the work for an opportunity with the standard rates of each role.
+- [How a lead becomes a project](https://niranjan-kebs.github.io/help-center/sell/concept-how-a-lead-becomes-a-project/): A lead is a prospect you still have to qualify. Once you confirm there is a real need and a budget, you convert it to an opportunity, usually on an existing account.
+- [How a quote is priced](https://niranjan-kebs.github.io/help-center/sell/concept-how-a-quote-is-priced/): A quote is built from positions. Each position is a role from a rate card, with hours or a quantity, a bill rate and a cost rate. License and expense lines are non-manpower positions.
+- [Opportunity stages and check gates](https://niranjan-kebs.github.io/help-center/sell/concept-opportunity-stages-and-check-gates/): Stages describe how far a deal has come. Check gates decide what must be true before a stage can change.
+- [Rate cards](https://niranjan-kebs.github.io/help-center/sell/concept-rate-cards/): A rate card is a priced list of roles for a customer, a region or the whole company. It holds the bill rate and the standard cost rate per role, with validity dates.
+- [Convert a lead to an opportunity](https://niranjan-kebs.github.io/help-center/sell/convert-a-lead-to-an-opportunity/): Turn a qualified lead into an opportunity that your team can forecast.
+- [Create a lead](https://niranjan-kebs.github.io/help-center/sell/create-a-lead/): Add a new prospect to CRM so that your team can qualify it and track it.
+- [Create an opportunity](https://niranjan-kebs.github.io/help-center/sell/create-an-opportunity/): Start a deal on an account so that your team can forecast it and quote it.
+- [I cannot mark the deal won](https://niranjan-kebs.github.io/help-center/sell/fix-i-cannot-mark-the-deal-won/)
+- [I cannot move the opportunity to the next stage](https://niranjan-kebs.github.io/help-center/sell/fix-i-cannot-move-the-opportunity-to-the-next-stage/)
+- [Why does my quote need approval?](https://niranjan-kebs.github.io/help-center/sell/fix-why-does-my-quote-need-approval/)
+- [Why is my quote total different from the rate card?](https://niranjan-kebs.github.io/help-center/sell/fix-why-is-my-quote-total-different-from-the-rate-card/)
+- [Mark an opportunity won or lost](https://niranjan-kebs.github.io/help-center/sell/mark-an-opportunity-won-or-lost/): Close a deal as won or lost so that the pipeline and the forecast stay correct.
+- [Move an opportunity to the next stage](https://niranjan-kebs.github.io/help-center/sell/move-an-opportunity-to-the-next-stage/): Update the stage of a deal so that the pipeline and the forecast stay correct.
+- [Send a quote for approval](https://niranjan-kebs.github.io/help-center/sell/send-a-quote-for-approval/): Get a quote signed off before it goes to the customer.
+- [Set a revenue target on an account](https://niranjan-kebs.github.io/help-center/sell/set-a-revenue-target-on-an-account/): Plan the revenue for a key account and track it against the actual revenue.
+- [Start work before the deal is won](https://niranjan-kebs.github.io/help-center/sell/start-work-before-the-deal-is-won/): Open an early-start project from a quote that is not yet won.
+- [Staff: Resource management](https://niranjan-kebs.github.io/help-center/staff/): Put the right people on the work without overbooking anyone.
+- [Allocate a person to a project](https://niranjan-kebs.github.io/help-center/staff/allocate-a-person-to-a-project/): Propose a person for a demand and send the booking for approval.
+- [Check a person’s fit and availability](https://niranjan-kebs.github.io/help-center/staff/check-a-persons-fit-and-availability/): See who can fill a demand, and why.
+- [Bench and utilization](https://niranjan-kebs.github.io/help-center/staff/concept-bench-and-utilization/): Bench means a billable-eligible person below 50% utilization for 14 continuous working days. Internal project hours count or do not count as work, by setting.
+- [From demand to allocation](https://niranjan-kebs.github.io/help-center/staff/concept-from-demand-to-allocation/): A resource request (a demand) describes who a project needs: role, skills, dates, hours or percentage, and location.
+- [How fit is checked](https://niranjan-kebs.github.io/help-center/staff/concept-how-fit-is-checked/): For each demand, KEBS.AI ranks people by the factors your administrator weights: skill match, free time in the period, current load, how many projects they are on, time since their last break, and the confidence of the data behind the score.
+- [Soft and hard bookings](https://niranjan-kebs.github.io/help-center/staff/concept-soft-and-hard-bookings/): A soft booking reserves a person while the project is uncertain, for example before a deal is won. A share of soft hours counts as booked when load is calculated.
+- [Convert a soft booking to hard](https://niranjan-kebs.github.io/help-center/staff/convert-a-soft-booking-to-hard/): Commit a person who was held tentatively.
+- [Extend or release an allocation](https://niranjan-kebs.github.io/help-center/staff/extend-or-release-an-allocation/): Change how long a person stays on a project.
+- [I cannot find a person in search](https://niranjan-kebs.github.io/help-center/staff/fix-i-cannot-find-a-person-in-search/)
+- [Why does the person show over-allocated?](https://niranjan-kebs.github.io/help-center/staff/fix-why-does-the-person-show-over-allocated/)
+- [Why is a booking waiting for approval?](https://niranjan-kebs.github.io/help-center/staff/fix-why-is-a-booking-waiting-for-approval/)
+- [Raise a resource request](https://niranjan-kebs.github.io/help-center/staff/raise-a-resource-request/): Ask the resource management group for a person by role, skills, dates and effort.
+- [Replace a person on a project](https://niranjan-kebs.github.io/help-center/staff/replace-a-person-on-a-project/): Hand a booking over to another person.
+- [Review bench and capacity](https://niranjan-kebs.github.io/help-center/staff/review-bench-and-capacity/): See who is free, and where demand is more than supply.
+- [Getting started](https://niranjan-kebs.github.io/help-center/start/): Your first hour in KEBS.AI, and a path for each role.
+- [How KEBS.AI is organized](https://niranjan-kebs.github.io/help-center/start/concept-how-kebsai-is-organized/): One record runs from the first quote to recognized revenue. CRM creates the opportunity and quote. The project takes the quote as its budget; Resource management staffs it; Timesheet records the work; Billing invoices it; Revenue recognizes it.
+- [Roles and what they see](https://niranjan-kebs.github.io/help-center/start/concept-roles-and-what-they-see/): Your role decides which apps you see and what you can change. Employees see Timesheet and their projects. Managers also see approvals and their team. Finance sees billing, revenue and period close. Administrators see Settings.
+- [I cannot see a module I need](https://niranjan-kebs.github.io/help-center/start/fix-i-cannot-see-a-module-i-need/)
+- [I cannot sign in](https://niranjan-kebs.github.io/help-center/start/fix-i-cannot-sign-in/)
+- [Sign in for the first time](https://niranjan-kebs.github.io/help-center/start/sign-in-for-the-first-time/): Accept an invitation and set up your account.
+- [Start a free trial](https://niranjan-kebs.github.io/help-center/start/start-a-free-trial/): Get a workspace with sample data and roles.
+- [Your first week as a project manager](https://niranjan-kebs.github.io/help-center/start/your-first-week-as-a-project-manager/): Create a project, plan it and staff it.
+- [Your first week as a resource manager](https://niranjan-kebs.github.io/help-center/start/your-first-week-as-a-resource-manager/): Fill demand and watch capacity.
+- [Your first week as a team member](https://niranjan-kebs.github.io/help-center/start/your-first-week-as-a-team-member/): Log time, submit it and request leave.
+- [Your first week as an administrator](https://niranjan-kebs.github.io/help-center/start/your-first-week-as-an-administrator/): Set up the workspace.
+- [Your first week in finance](https://niranjan-kebs.github.io/help-center/start/your-first-week-in-finance/): Bill, recognize and close.
+- [Track: Timesheet](https://niranjan-kebs.github.io/help-center/track/): Log time and expenses, apply for leave and get it all approved.
+- [Apply for leave](https://niranjan-kebs.github.io/help-center/track/apply-for-leave/): Ask your line manager for time off.
+- [Approve your team’s timesheets](https://niranjan-kebs.github.io/help-center/track/approve-your-teams-timesheets/): Review and approve submitted time.
+- [How time flows to revenue and billing](https://niranjan-kebs.github.io/help-center/track/concept-how-time-flows-to-revenue-and-billing/): Time is logged against a project, and for some projects a task or activity. Submitted time goes to the approver set by the approval chain.
+- [Leave, holidays and overtime](https://niranjan-kebs.github.io/help-center/track/concept-leave-holidays-and-overtime/): Leave is requested with a type and approved by the person that your company sets. Approved leave and public holidays can be filled into the timesheet automatically.
+- [Submission and approval windows](https://niranjan-kebs.github.io/help-center/track/concept-submission-and-approval-windows/): Timesheets are submitted weekly or monthly. The window is the number of days after the period in which you can submit. Late submission can be allowed with a reason.
+- [What you can log time against](https://niranjan-kebs.github.io/help-center/track/concept-what-you-can-log-time-against/): You can log time only on projects where you have an allocation, and only on the dates of that allocation. Your administrator also decides which project statuses accept time, and whether time is capped at budgeted hours.
+- [Copy last week](https://niranjan-kebs.github.io/help-center/track/copy-last-week/): Start a week from the entries of the previous week.
+- [I cannot log time on a project](https://niranjan-kebs.github.io/help-center/track/fix-i-cannot-log-time-on-a-project/)
+- [I logged time on the wrong project](https://niranjan-kebs.github.io/help-center/track/fix-i-logged-time-on-the-wrong-project/)
+- [Why is my timesheet locked?](https://niranjan-kebs.github.io/help-center/track/fix-why-is-my-timesheet-locked/)
+- [Why was my submission rejected?](https://niranjan-kebs.github.io/help-center/track/fix-why-was-my-submission-rejected/)
+- [Log time against a project](https://niranjan-kebs.github.io/help-center/track/log-time-against-a-project/): Record the hours that you worked on a project task.
+- [Request a correction to a locked period](https://niranjan-kebs.github.io/help-center/track/request-a-correction-to-a-locked-period/): Change time in a period that is locked or closed.
+- [Submit an expense](https://niranjan-kebs.github.io/help-center/track/submit-an-expense/): Claim a cost you paid for a project.
+- [Submit your timesheet](https://niranjan-kebs.github.io/help-center/track/submit-your-timesheet/): Send the week to your approvers.
+- [Use the timer](https://niranjan-kebs.github.io/help-center/track/use-the-timer/): Track time as you work instead of entering it afterwards.
+- [Work apps](https://niranjan-kebs.github.io/help-center/workapps/): The inbox side of KEBS.AI: approve, discuss, follow up and stay informed.
+- [Approve or return a request](https://niranjan-kebs.github.io/help-center/workapps/approve-or-return-a-request/): Act on an item in My approvals.
+- [CTAs](https://niranjan-kebs.github.io/help-center/workapps/concept-ctas/): A CTA (call to action) is a follow-up task created from a template: a review, a reminder, a check. CTAs can repeat on a schedule and are numbered by the format in your settings.
+- [How approvals are routed](https://niranjan-kebs.github.io/help-center/workapps/concept-how-approvals-are-routed/): Each kind of request, from a quote to a timesheet, has an approval chain. The chain finds the approver by role, by reporting line or by a named person, with a fallback when none is found.
+- [Notifications](https://niranjan-kebs.github.io/help-center/workapps/concept-notifications/): Notifications tell you about mentions, assignments, approvals and changes to records you follow. Your administrator sets which events notify and over which channel. You choose what you see in Preferences.
+- [Create a CTA](https://niranjan-kebs.github.io/help-center/workapps/create-a-cta/): Set a follow-up for yourself or someone else.
+- [Delegate your approvals](https://niranjan-kebs.github.io/help-center/workapps/delegate-your-approvals/): Hand your approvals to someone while you are away.
+- [I cannot approve this request](https://niranjan-kebs.github.io/help-center/workapps/fix-i-cannot-approve-this-request/)
+- [Where is my approval request?](https://niranjan-kebs.github.io/help-center/workapps/fix-where-is-my-approval-request/)
+- [Select your notifications](https://niranjan-kebs.github.io/help-center/workapps/select-your-notifications/): Decide what you are told about and where.
+- [Start a quick collaboration](https://niranjan-kebs.github.io/help-center/workapps/start-a-quick-collaboration/): Discuss a record with colleagues without leaving it.
+- [Executive Workspace](https://niranjan-kebs.github.io/help-center/workspace/): The leadership view: forecast, margin, pipeline and capacity in one place.
+- [Ask Kaïs about the quarter](https://niranjan-kebs.github.io/help-center/workspace/ask-kais-about-the-quarter/): Get a figure for the quarter in plain language.
+- [What the workspace shows](https://niranjan-kebs.github.io/help-center/workspace/concept-what-the-workspace-shows/): Tiles for Margin, Billing, DSO, Accrual dependency, Revenue gap, Forecast accuracy, Revenue at risk and Net revenue retention. Each shows the value, the change, plan and forecast, and an “as of” time.
+- [Where each number comes from](https://niranjan-kebs.github.io/help-center/workspace/concept-where-each-number-comes-from/): Every KPI is defined in the KPI catalog: the formula, the source records and the refresh time. Select a tile to see the definition and drill into the records.
+- [Customize the workspace](https://niranjan-kebs.github.io/help-center/workspace/customize-the-workspace/): Select the measures on your board and set their plans.
+- [Why is a tile marked stale?](https://niranjan-kebs.github.io/help-center/workspace/fix-why-is-a-tile-marked-stale/)
+- [Read a KPI tile](https://niranjan-kebs.github.io/help-center/workspace/read-a-kpi-tile/): Understand a measure on your workspace and what to do about it.
+
+## Optional
+- [Sitemap](https://niranjan-kebs.github.io/sitemap.xml)
+- Contact: sales@kebs.ai

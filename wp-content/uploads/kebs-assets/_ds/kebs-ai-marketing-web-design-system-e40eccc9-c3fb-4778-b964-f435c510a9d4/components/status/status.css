@@ -1,0 +1,29 @@
+.kebs-badge{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:var(--radius-pill);font-family:var(--font-body);font-size:0.8125rem;line-height:1;font-weight:600;white-space:nowrap;color:var(--text-strong);background:var(--surface-sunken);border:1px solid transparent}
+.kebs-badge--sm{height:22px;padding:0 8px;font-size:0.75rem;gap:4px}
+.kebs-badge--primary{background:var(--surface-selected);color:var(--kebs-primary-hover)}
+.kebs-badge--outline{background:var(--surface-card);border-color:var(--border-strong);color:var(--text-body)}
+.kebs-badge--lilac{background:var(--kebs-lilac);color:var(--kebs-ink)}
+.kebs-badge--peach{background:var(--kebs-peach);color:var(--kebs-ink)}
+.kebs-badge--sky{background:var(--kebs-sky);color:var(--kebs-ink)}
+.kebs-badge--dark{background:var(--kebs-ink);color:#fff}
+
+.kebs-status{display:inline-flex;align-items:center;gap:6px;font-family:var(--font-body);font-size:0.8125rem;line-height:1.2;font-weight:600;white-space:nowrap}
+.kebs-status--pill{height:26px;padding:0 10px 0 8px;border-radius:var(--radius-pill)}
+.kebs-status--success{color:var(--status-success)}
+.kebs-status--warning{color:var(--status-warning)}
+.kebs-status--error{color:var(--status-error)}
+.kebs-status--info{color:var(--status-info)}
+.kebs-status--neutral{color:var(--text-muted)}
+.kebs-status--pill.kebs-status--success{background:var(--status-success-bg);color:var(--status-success-on-tint)}
+.kebs-status--pill.kebs-status--warning{background:var(--status-warning-bg);color:var(--status-warning-on-tint)}
+.kebs-status--pill.kebs-status--error{background:var(--status-error-bg);color:var(--status-error-on-tint)}
+.kebs-status--pill.kebs-status--info{background:var(--status-info-bg);color:var(--status-info-on-tint)}
+.kebs-status--pill.kebs-status--neutral{background:var(--surface-sunken);color:var(--text-body)}
+.kebs-status--dot{font-weight:500;color:var(--text-body)}
+.kebs-status__dot{width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+.kebs-status--dot.kebs-status--success .kebs-status__dot{background:var(--status-success)}
+.kebs-status--dot.kebs-status--warning .kebs-status__dot{background:var(--status-warning)}
+.kebs-status--dot.kebs-status--error .kebs-status__dot{background:var(--status-error)}
+.kebs-status--dot.kebs-status--info .kebs-status__dot{background:var(--status-info)}
+.kebs-status--dot.kebs-status--neutral .kebs-status__dot{background:var(--border-control)}
+.kebs-status--dot{color:var(--text-body)}

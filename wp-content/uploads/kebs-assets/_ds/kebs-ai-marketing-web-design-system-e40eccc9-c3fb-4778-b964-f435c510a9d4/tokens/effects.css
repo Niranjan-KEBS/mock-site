@@ -1,0 +1,22 @@
+/* KEBS.AI borders, shadows, glass and focus. Shadows are cool-tinted from Ink. */
+:root{
+--border-width:1px; /* @kind spacing */
+--border-hairline:1px solid var(--kebs-border); /* @kind other */
+
+--shadow-xs:0 1px 2px rgba(15,42,48,.06);
+--shadow-sm:0 1px 2px rgba(15,42,48,.05),0 2px 8px rgba(15,42,48,.05);
+--shadow-md:0 2px 4px rgba(15,42,48,.04),0 10px 28px rgba(15,42,48,.08);
+--shadow-menu:0 2px 6px rgba(15,42,48,.05),0 18px 48px rgba(15,42,48,.12);
+--shadow-focal:0 4px 10px rgba(15,42,48,.05),0 28px 72px rgba(15,42,48,.16);
+
+--glass-bg:rgba(255,255,255,.72);
+--glass-bg-dark:rgba(15,42,48,.66);
+--glass-border:rgba(255,255,255,.7);
+--glass-blur:saturate(160%) blur(16px); /* @kind other */
+--glass-fallback:#FFFFFF;
+
+--focus-ring:0 0 0 2px var(--kebs-surface),0 0 0 4px var(--focus-color);
+--focus-ring-on-dark:0 0 0 2px var(--kebs-ink),0 0 0 4px var(--focus-color-on-dark);
+--focus-outline:2px solid var(--focus-color); /* @kind other */
+--focus-offset:2px; /* @kind spacing */
+}

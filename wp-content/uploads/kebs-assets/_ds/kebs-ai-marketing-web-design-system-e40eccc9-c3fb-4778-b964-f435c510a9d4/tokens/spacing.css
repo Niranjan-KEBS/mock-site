@@ -1,0 +1,30 @@
+/* KEBS.AI spacing, layout and radius tokens. 4px base. */
+:root{
+--space-1:4px;
+--space-2:8px;
+--space-3:12px;
+--space-4:16px;
+--space-5:24px;
+--space-6:32px;
+--space-7:48px;
+--space-8:64px;
+--space-9:80px;
+--space-10:104px;
+--space-11:128px;
+
+--container:1240px;
+--container-narrow:800px;
+--gutter:clamp(20px,5vw,72px); /* @kind spacing */
+--grid-columns:12; /* @kind other */
+--grid-gap:clamp(16px,2vw,24px);
+--section-y:clamp(56px,9vw,120px); /* @kind spacing */
+--section-y-tight:clamp(40px,6vw,80px); /* @kind spacing */
+--header-h:72px;
+--tap-min:44px;
+
+--radius-control:8px;
+--radius-card:14px;
+--radius-panel:20px;
+--radius-feature:28px;
+--radius-pill:999px;
+}

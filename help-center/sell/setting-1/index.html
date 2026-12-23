@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script>/* kora-poc: no form data leaves this test copy */(function(){var f=window.fetch;if(!f)return;window.fetch=function(u){var s=typeof u==="string"?u:(u&&u.url)||"";if(/formsubmit\.co/i.test(s))return Promise.resolve(new Response('{"success":true}',{status:200,headers:{"Content-Type":"application/json"}}));return f.apply(this,arguments)}})();</script><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Activate Revenue Target | KEBS.AI Help Center</title><meta name="description" content="Enable revenue target configuration and tracking at Account level"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><meta property="og:type" content="website"><meta property="og:site_name" content="KEBS.AI"><meta property="og:title" content="Activate Revenue Target | KEBS.AI Help Center"><meta property="og:description" content="Enable revenue target configuration and tracking at Account level"><meta property="og:url" content="https://niranjan-kebs.github.io/help-center/sell/setting-1/"><meta name="twitter:card" content="summary"><link rel="canonical" href="https://niranjan-kebs.github.io/help-center/sell/setting-1/"><link rel="icon" href="/wp-content/uploads/kebs-assets/assets/favicon/favicon.ico" sizes="any"><link rel="icon" href="/wp-content/uploads/kebs-assets/assets/favicon/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/wp-content/uploads/kebs-assets/assets/favicon/apple-touch-icon.png"><style>body{margin:0}</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Help Center", "item": "https://niranjan-kebs.github.io/help-center/"}, {"@type": "ListItem", "position": 2, "name": "CRM and quotes", "item": "https://niranjan-kebs.github.io/help-center/sell/"}, {"@type": "ListItem", "position": 3, "name": "Activate Revenue Target", "item": "https://niranjan-kebs.github.io/help-center/sell/setting-1/"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "HowTo", "name": "Activate Revenue Target", "description": "Enable revenue target configuration and tracking at Account level", "url": "https://niranjan-kebs.github.io/help-center/sell/setting-1/", "step": [{"@type": "HowToStep", "position": 1, "text": "Open Settings, then Admin settings, then Business conditions."}, {"@type": "HowToStep", "position": 2, "text": "Open the Account tab and find “Activate Revenue Target” under Target."}, {"@type": "HowToStep", "position": 3, "text": "Change the value, then select Save."}]}</script></head>
+<body><div data-kora-poc-note role="note" style="background:#0F2A30;color:#E6F2F1;font:500 13px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;padding:8px 16px;text-align:center">Test copy of the KEBS.AI website, used to prototype the Kora assistant. This is not the official site: <a href="https://kebs.ai/" style="color:#6FD1C3">kebs.ai</a></div>
+<!-- KEBS.AI header block. Add once to the site header (or to the top of every page). -->
+<link rel="stylesheet" href="/wp-content/uploads/kebs-assets/_ds/kebs-ai-marketing-web-design-system-e40eccc9-c3fb-4778-b964-f435c510a9d4/styles.css">
+<style>
+.kebs-mega[id$="-menu-product"] .kebs-mega__panel{grid-template-columns:minmax(0,1fr) 340px;gap:8px;padding:8px;border-radius:24px}
+.kebs-mega[id$="-menu-product"] .kebs-mega__main{padding:20px 12px 12px;gap:0}
+.kebs-mega[id$="-menu-product"] .kebs-mega__cols{grid-template-columns:minmax(0,1fr)!important;gap:0}
+.kebs-mega[id$="-menu-product"] .kebs-mega__heading{border:0;padding:0 12px;margin:0 0 10px;font-size:13px;color:var(--text-muted)}
+.kebs-mega[id$="-menu-product"] .kebs-mega__col:first-child .kebs-mega__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}
+.kebs-mega[id$="-menu-product"] .kebs-mega__list li{display:flex}
+.kebs-mega[id$="-menu-product"] .kebs-mega__item{flex:1;padding:12px;gap:14px;align-items:flex-start}
+.kebs-mega[id$="-menu-product"] .kebs-mega__icon{width:40px;height:40px;border-radius:10px}
+.kebs-mega[id$="-menu-product"] .kebs-mega__text{padding-top:2px}
+.kebs-mega[id$="-menu-product"] .kebs-mega__col:nth-child(2){margin-top:12px;padding-top:16px;border-top:1px solid var(--border-default)}
+.kebs-mega[id$="-menu-product"] .kebs-mega__col:nth-child(2) .kebs-mega__heading{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
+.kebs-mega[id$="-menu-product"] .kebs-mega__col:nth-child(2) .kebs-mega__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.kebs-mega[id$="-menu-product"] .kebs-mega__col:nth-child(2) .kebs-mega__item{align-items:center;background:var(--kebs-canvas)}
+.kebs-mega[id$="-menu-product"] .kebs-mega__col:nth-child(2) .kebs-mega__item:hover{background:var(--kebs-brand-50)}
+.kebs-mega[id$="-menu-product"] .kebs-mega__col:nth-child(2) .kebs-mega__icon{background:#fff;box-shadow:inset 0 0 0 1px var(--border-default)}
+.kebs-mega:not([id$="-menu-product"]) .kebs-mega__panel{grid-template-columns:minmax(0,7fr) minmax(0,3fr);gap:8px;padding:8px;border-radius:24px}
+.kebs-mega:not([id$="-menu-product"]) .kebs-mega__main{padding:20px 12px 12px;gap:0}
+.kebs-mega:not([id$="-menu-product"]) .kebs-mega__cols{gap:8px 16px}
+.kebs-mega:not([id$="-menu-product"]) .kebs-mega__heading{border:0;padding:0 14px;margin:0 0 10px;font-size:13px;color:var(--text-muted)}
+.kebs-mega:not([id$="-menu-product"]) .kebs-mega__list{gap:4px}
+.kebs-mega:not([id$="-menu-product"]) .kebs-mega__item{align-items:center;padding:12px 14px;gap:16px;border-radius:12px;transition:background-color 160ms cubic-bezier(0.22,1,0.36,1)}
+.kebs-mega .kebs-mega__icon{width:40px;height:40px;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1px var(--border-default);color:var(--kebs-ink)}
+.kebs-mega .kebs-mega__item:hover,.kebs-mega .kebs-mega__item:focus-visible,.kebs-mega .kebs-mega__item[aria-current]{background:var(--kebs-canvas)}
+.kebs-mega .kebs-mega__item:hover .kebs-mega__icon,.kebs-mega .kebs-mega__item:focus-visible .kebs-mega__icon,.kebs-mega .kebs-mega__item[aria-current] .kebs-mega__icon{background:#fff;color:var(--kebs-brand-700)}
+.kebs-mega .kebs-mega__label{font-size:15px;transition:color 160ms cubic-bezier(0.22,1,0.36,1)}
+.kebs-mega .kebs-mega__item:hover .kebs-mega__label,.kebs-mega .kebs-mega__item:focus-visible .kebs-mega__label,.kebs-mega .kebs-mega__item[aria-current] .kebs-mega__label{color:var(--kebs-brand-700)}
+.kebs-mega .kebs-mega__featured{padding:28px 28px 232px;gap:12px}
+.kebs-mega .kebs-mega__feyebrow{margin:0}
+.kebs-mega .kebs-mega__ftitle{font-size:1.375rem;line-height:1.25;letter-spacing:-0.01em;text-wrap:balance}
+.kebs-mega .kebs-mega__fdesc{text-wrap:pretty}
+.kebs-mega .kebs-mega__fcta{margin-top:4px;padding-top:0}
+.kebs-mega .kebs-mega__featured::after{left:24px;right:24px;bottom:24px;height:184px;border-radius:12px;background-position:left top;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 8px 24px rgba(0,0,0,.3)}
+.kebs-mega .kebs-mega__featured:hover::after{transform:none}
+@media (max-width:1180px){.kebs-mega .kebs-mega__featured{padding:24px 24px 208px}.kebs-mega .kebs-mega__featured::after{left:20px;right:20px;bottom:20px;height:168px}}
+.kebs-mega__featured{position:relative;overflow:hidden;justify-content:flex-start;padding:28px 28px 228px;border-radius:18px}
+.kebs-mega__featured::before{display:none}
+.kebs-mega__featured::after{content:"";position:absolute;left:28px;right:-48px;bottom:-28px;height:204px;border-radius:10px 0 0 0;background:#fff url("/wp-content/uploads/kebs-assets/assets/illus/menu-invoice.svg") left top/cover no-repeat;box-shadow:0 -8px 32px rgba(0,0,0,.35);transition:transform 700ms cubic-bezier(0.22,1,0.36,1)}
+.kebs-mega:not([id$="-menu-product"]) .kebs-mega__featured::after{background-image:url("/wp-content/uploads/kebs-assets/assets/illus/menu-decisions.svg")}
+.kebs-mega__featured:hover::after{transform:translate(-8px,-8px)}
+.kebs-mega__feyebrow{margin-top:0}
+.kebs-mega__fcta{margin-top:4px;padding-top:4px}
+@media (max-width:1180px){.kebs-mega[id$="-menu-product"] .kebs-mega__panel{grid-template-columns:minmax(0,1fr) 280px}.kebs-mega__featured{padding:24px 24px 188px}.kebs-mega__featured::after{left:24px;height:168px}}
+@media (prefers-reduced-motion:reduce){.kebs-mega__featured::after{transition:none}}
+[data-annc] a:hover [data-annc-more],[data-annc] a:hover [data-annc-short]{text-decoration:underline}[data-annc] button:hover{color:#fff;background:rgba(255,255,255,.08)}[data-annc] a:focus-visible,[data-annc] button:focus-visible{outline:2px solid var(--kebs-brand-300);outline-offset:2px;border-radius:6px}
+.kebs-mega__item[href*="kais"] .kebs-mega__icon{background:#fff url(/wp-content/uploads/kebs-assets/assets/kais-symbol.svg) center/14px 16px no-repeat}.kebs-mega__item[href*="kais"] .kebs-mega__icon .kebs-icon{visibility:hidden}.kebs-mega__item[href*="kais"]:hover .kebs-mega__icon,.kebs-mega__item[href*="kais"]:focus-visible .kebs-mega__icon{background:#fff url(/wp-content/uploads/kebs-assets/assets/kais-symbol.svg) center/14px 16px no-repeat;box-shadow:inset 0 0 0 2px #C9381F}[data-annc-short]{display:none}@media (max-width:720px){[data-annc-more],[data-annc-pill]{display:none}[data-annc-short]{display:inline}}
+
+/* V7: menu cards are dark text cards without an illustration */
+.kebs-mega .kebs-mega__featured,.kebs-mega__featured{justify-content:flex-end;padding:28px!important;min-height:220px;background-image:radial-gradient(80% 80% at 100% 0%,rgba(60,196,174,.3),rgba(60,196,174,0) 70%)}
+.kebs-mega .kebs-mega__featured::after,.kebs-mega__featured::after{display:none!important}
+/* Theme toggle */
+.kebs-theme-btn{all:unset;box-sizing:border-box;cursor:pointer;width:40px;height:40px;display:inline-grid;place-items:center;border-radius:10px;color:var(--text-strong)}
+.kebs-theme-btn:hover{background:var(--surface-sunken)}.kebs-theme-btn:focus-visible{outline:2px solid var(--focus-color);outline-offset:2px}
+.kebs-theme-btn .i-sun{display:none}html[data-kebs-theme="dark"] .kebs-theme-btn .i-sun{display:block}html[data-kebs-theme="dark"] .kebs-theme-btn .i-moon{display:none}
+/* V7: dark theme. Light stays the default; the header button switches it and the choice is kept. */
+html[data-kebs-theme="dark"]{color-scheme:dark;
+--kebs-text:#C9DADC;--kebs-muted:#A3BDC1;--kebs-canvas:#0C2026;--kebs-surface:#113038;--kebs-border:#1F454D;--kebs-border-strong:#2A5760;--kebs-control-border:#6A9298;
+--kebs-brand-50:#14443F;--kebs-brand-100:#17504A;--kebs-primary-tint:#14443F;--kebs-primary-tint-strong:#17504A;
+--kebs-peach:#3A2A28;--kebs-peach-soft:#2E2422;--kebs-lilac:#2B2A45;--kebs-lilac-soft:#24233A;--kebs-sky:#1F3450;--kebs-sky-soft:#1A2C44;
+--kebs-success-tint:#143F30;--kebs-warning-tint:#3F3019;--kebs-error-tint:#45232B;--kebs-info-tint:#173F47;
+--text-strong:#F2F7F7;--text-body:#C9DADC;--text-muted:#A3BDC1;--text-link:#5FD4C1;--text-link-hover:#7FE0CF;
+--surface-page:#0C2026;--surface-card:#113038;--surface-sunken:#173F47;--surface-dark:#081A1F;--surface-dark-raised:#113038;--surface-disabled:#173F47;
+--border-default:#1F454D;--border-strong:#2A5760;--border-control:#6A9298;--action-secondary-bg:#113038;--action-secondary-hover:#173F47;
+--status-success-on-tint:#7FE0A6;--status-warning-on-tint:#F3C27A;--status-error-on-tint:#FF9A9E;--status-info-on-tint:#E8F1F2;--focus-color:#5FD4C1}
+html[data-kebs-theme="dark"] body{background:#0C2026;color:#C9DADC}
+html[data-kebs-theme="dark"]{--kd-page:#0C2026;--kd-surface:#113038;--kd-sunken:#173F47;--kd-header-row:#1A3F47;--kd-selected:#14443F;--kd-danger-bg:#45232B;--kd-success-bg:#143F30;--kd-warning-bg:#3F3019;--kd-info-bg:#23305A;--kd-kais-bg:#3A2A28;--kd-ink:#081A1F;--kd-tint-section:#0F2A30;--kd-text:#E8F1F2;--kd-text-2:#A3BDC1;--kd-accent-text:#5FD4C1;--kd-accent-hover:#7FE0CF;--kd-th-text:#CFE0E2;--kd-danger:#FF9A9E;--kd-success:#7FE0A6;--kd-warning:#F3C27A;--kd-kais-text:#FFA48A;--kd-border:#1F454D;--kd-border-tint:#2A5760;--kd-control:#6A9298}
+html[data-kebs-theme="dark"] .kebs-header__bar,html[data-kebs-theme="dark"] .kebs-header{background:rgba(12,32,38,.92)}
+html[data-kebs-theme="dark"] .kebs-header__logo img{content:url(/wp-content/uploads/kebs-assets/assets/kebs-logo-reversed.svg)}
+html[data-kebs-theme="dark"] .kebs-header__logo path[fill="#0F2A30"],html[data-kebs-theme="dark"] .kebs-footer path[fill="#0F2A30"]{fill:#FFFFFF}
+html[data-kebs-theme="dark"] .kebs-nav-trigger.is-current,html[data-kebs-theme="dark"] .kebs-nav-trigger[aria-expanded="true"],html[data-kebs-theme="dark"] .kebs-mega .kebs-mega__item:hover .kebs-mega__label{color:#5FD4C1}
+html[data-kebs-theme="dark"] .kebs-nav-trigger:hover{background:rgba(255,255,255,.06)}
+html[data-kebs-theme="dark"] .kebs-mega .kebs-mega__icon,html[data-kebs-theme="dark"] .kebs-mega[id$="-menu-product"] .kebs-mega__col:nth-child(2) .kebs-mega__icon{background-color:#113038!important;box-shadow:inset 0 0 0 1px #1F454D!important;color:#5FD4C1!important;transition:none!important}html[data-kebs-theme="dark"] .kebs-mega .kebs-mega__icon svg{color:#5FD4C1!important}html[data-kebs-theme="dark"] .kebs-mega .kebs-mega__item:hover .kebs-mega__icon,html[data-kebs-theme="dark"] .kebs-mega .kebs-mega__item:focus-visible .kebs-mega__icon{background-color:#173F47!important}
+
+/* Logo carousel (all customer logo strips): V7 sizing, 36px logos with 32px between them */
+.k-marq{width:100%;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.k-marq-track{display:flex;width:max-content;animation:kMarq 40s linear infinite}
+.k-marq:hover .k-marq-track,.k-marq:focus-within .k-marq-track{animation-play-state:paused}
+.k-marq ul{margin:0;padding:0;list-style:none;display:flex;align-items:center}
+.k-marq li{flex:none;display:flex;align-items:center;justify-content:center;height:52px;padding:0 16px}
+.k-marq img{display:block;height:36px;width:auto;max-width:230px;object-fit:contain}
+html[data-kebs-theme="dark"] img[src*="assets/logos/"]{filter:brightness(0) invert(1);opacity:.82}
+@keyframes kMarq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.k-marq-track{animation:none;width:100%}.k-marq-track>ul[aria-hidden]{display:none}.k-marq ul{flex-wrap:wrap;justify-content:center;row-gap:12px}}
+
+html[data-kebs-theme="dark"] div[aria-hidden="true"][style*="pointer-events: none"] svg{opacity:.14}
+
+.kebs-btn{border-radius:8px!important;min-height:48px;padding:0 22px;font-size:16px;letter-spacing:0;transition:background-color 160ms cubic-bezier(.22,1,.36,1),transform 160ms cubic-bezier(.22,1,.36,1),box-shadow 160ms}.kebs-btn--lg{min-height:48px;padding:0 22px;font-size:16px}.kebs-btn--sm{min-height:40px;padding:0 16px;font-size:15px}.kebs-btn--primary{background:#0F7A6C;color:#fff;box-shadow:0 6px 16px rgba(13,122,110,.28)}.kebs-btn--primary:hover{background:#0B5F55;color:#fff;transform:translateY(-1px)}.kebs-btn--secondary{background:transparent;border-color:transparent;box-shadow:inset 0 0 0 1px #6B8387;color:var(--text-strong)}.kebs-btn--secondary:hover{background:rgba(15,122,108,.06);border-color:transparent}.kebs-btn--inverse{background:#3CC4AE;color:#062428}.kebs-btn--inverse:hover{background:#5FD4C1;color:#062428;transform:translateY(-1px)}.kebs-header__actions .kebs-btn{min-height:42px;padding:0 18px;font-size:15px}html[data-kebs-theme="dark"] .kebs-btn--secondary{box-shadow:inset 0 0 0 1px #2C5A63;color:#E8F1F2}html[data-kebs-theme="dark"] .kebs-btn--primary{background:#3CC4AE;color:#062428;box-shadow:none}@media (min-width:961px){.kebs-header__inner{max-width:1240px!important;padding-inline:40px!important}.kebs-footer__inner{max-width:1240px!important;padding-left:40px!important;padding-right:40px!important}}.k-marq img[src*="maveric-color"]{transform:translateY(-6px)}.k-marq img[src*="evalueserve"]{width:160px;height:auto}
+
+/* Kaïs word color, on every page: each letter of "Kaïs" steps from coral to amber, like the Kaïs logo.
+   Light backgrounds: K #C9381F, a #C3461A, ï #B95213, s #A65A08. Dark backgrounds: #F59A7E, #F7AA72, #F8BA66, #F9C85C. */
+::highlight(kais-l0){color:#C9381F}::highlight(kais-l1){color:#C3461A}::highlight(kais-l2){color:#B95213}::highlight(kais-l3){color:#A65A08}
+::highlight(kais-d0){color:#F59A7E}::highlight(kais-d1){color:#F7AA72}::highlight(kais-d2){color:#F8BA66}::highlight(kais-d3){color:#F9C85C}
+/* Where the page text cannot carry a bold tag (text that scripts fill in), a thin text shadow makes Kaïs look bold. */
+::highlight(kais-l0b){color:#C9381F;text-shadow:.6px 0 0 #C9381F}::highlight(kais-l1b){color:#C3461A;text-shadow:.6px 0 0 #C3461A}::highlight(kais-l2b){color:#B95213;text-shadow:.6px 0 0 #B95213}::highlight(kais-l3b){color:#A65A08;text-shadow:.6px 0 0 #A65A08}::highlight(kais-d0b){color:#F59A7E;text-shadow:.6px 0 0 #F59A7E}::highlight(kais-d1b){color:#F7AA72;text-shadow:.6px 0 0 #F7AA72}::highlight(kais-d2b){color:#F8BA66;text-shadow:.6px 0 0 #F8BA66}::highlight(kais-d3b){color:#F9C85C;text-shadow:.6px 0 0 #F9C85C}
+  
+
+.kh{--kd-text:#0C2026;--c-act:#0B6A5E;--c-ac:#0F7A6C;font-family:var(--font-body)}
+.kh .k-wrap{max-width:1240px;margin:0 auto;box-sizing:border-box;padding:0 40px}
+.kh .k-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:8px;font:600 16px/1 var(--font-body);text-decoration:none;transition:background-color 160ms cubic-bezier(.22,1,.36,1),transform 160ms cubic-bezier(.22,1,.36,1),box-shadow 160ms cubic-bezier(.22,1,.36,1)}
+.kh .k-btn:focus-visible,.kh .k-link:focus-visible,.kh .k-nav a:focus-visible{outline:2px solid #3CC4AE;outline-offset:2px}
+.kh .k-btn-primary{background:var(--kd-accent,#0F7A6C);color:var(--kd-on-accent,#FFFFFF);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 6px 16px rgba(13,122,110,.28)}
+.kh .k-btn-primary:hover{background:var(--kd-accent-hover,#0B6A5E);color:var(--kd-on-accent,#FFFFFF);transform:translateY(-1px)}
+.kh .k-link{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:600;text-decoration:none;color:var(--kd-accent-text,#0B6A5E)}
+.kh .k-link:hover{color:var(--kd-accent-hover,#0A5F54);text-decoration:underline;text-underline-offset:4px}
+.kh .k-card{transition:transform 200ms cubic-bezier(.22,1,.36,1),box-shadow 200ms cubic-bezier(.22,1,.36,1)}
+.kh .k-card:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(12,32,38,.10)}
+.kh .k-nav a{color:var(--kd-text,#0C2026);text-decoration:none;font-weight:500}
+.kh .k-nav a:hover,.kh .k-nav button:hover{color:var(--kd-accent-text,#0B6A5E)}
+.kh .k-nav button:focus-visible{outline:2px solid #3CC4AE;outline-offset:2px;border-radius:4px}
+.kh .k-mi:hover{background:var(--kd-sunken,#EEF4F4)}
+.kh .k-mi:focus-visible{outline:2px solid #0F7A6C;outline-offset:0}
+.kh .k-dark-only{display:none}
+.kh .k-show-sm{display:none!important}
+.kh .k-nav button[aria-expanded="true"] svg{transform:rotate(180deg)}
+.kh .k-nav button svg{transition:transform 160ms}
+.kh .k-nav .is-current{color:var(--c-act)!important;box-shadow:inset 0 -2px 0 var(--c-ac)!important}
+.kh [hidden],.kh [data-panel][hidden],.kh .k-show-sm[hidden]{display:none!important}
+.kh [data-panel]:not([hidden]){display:block}.kh [data-panel="mobile"]:not([hidden]){display:flex}
+@media (max-width:960px){.kh .k-show-sm{display:inline-flex!important}.kh .k-2col{grid-template-columns:minmax(0,1fr)!important}.kh .k-hide-sm{display:none!important}.kh .k-wrap{padding:0 20px}}
+@media (max-width:600px){.kh .k-ann-text{display:none}}
+@media (prefers-reduced-motion:reduce){.kh .k-btn,.kh .k-card{transition:none}.kh .k-btn:hover,.kh .k-card:hover{transform:none}}
+html[data-kebs-theme="dark"] .kh{--kd-page:#0C2026;--kd-surface:#113038;--kd-sunken:#173F47;--kd-text:#E8F1F2;--kd-text-2:#A3BDC1;--kd-accent-text:#5FD4C1;--kd-accent-hover:#7FE0CF;--kd-border:#1F454D;--kd-control:#6A9298;--kd-header:rgba(12,32,38,.88);--kd-ink:#081A1F;--kd-accent:#3CC4AE;--kd-on-accent:#062428;--c-act:#5FD4C1;--c-ac:#3CC4AE}
+.kh .kh-acc{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:52px;padding:0 4px;font:600 17px var(--font-display);color:var(--kd-text,#0C2026);border-bottom:1px solid var(--kd-border,#E1EAEB)}
+.kh .kh-acc:focus-visible{outline:2px solid #3CC4AE;outline-offset:2px;border-radius:4px}
+.kh .kh-acc svg{color:var(--kd-text-2,#4D6266);transition:transform 160ms}.kh .kh-acc[aria-expanded="true"] svg{transform:rotate(180deg);color:var(--kd-accent-text,#0B6A5E)}
+.kh .kh-accp{display:flex;flex-direction:column;padding:6px 0 10px}
+.kh .kh-accp[hidden]{display:none!important}
+.kh-scrim{position:fixed;left:0;right:0;bottom:0;top:var(--kh-top,112px);z-index:50;background:rgba(15,42,48,.12)}
+html[data-kebs-theme="dark"] .kh-scrim{background:rgba(0,0,0,.35)}
+.kh .km-stage{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#113038;overflow:hidden}
+.kh .km-stage svg{position:absolute;inset:0;width:100%;height:100%}
+.kh .km-plan{stroke:#24505A;stroke-width:1.5;stroke-dasharray:5 5;fill:none}
+.kh .km-line{fill:none;stroke:#5FD4C1;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:420;stroke-dashoffset:420;animation:km-draw 2.2s .2s ease-out forwards}
+.kh .km-dot{fill:#5FD4C1;opacity:0;animation:km-in .3s 2.3s forwards}
+.kh .km-big{position:absolute;left:16px;top:12px;color:#fff;font-weight:700;font-size:20px;font-variant-numeric:tabular-nums}
+.kh .km-big small{font-size:12px;color:#A3BDC1;font-weight:500}
+.kh .km-pill{position:absolute;left:14px;right:14px;bottom:12px;font-size:12px;line-height:1.4;color:#fff;background:#173F47;border:1px solid #24505A;padding:6px 10px;border-radius:8px;opacity:0;transform:translateY(6px);animation:km-up .45s 2.5s forwards}
+.kh .km-c{display:flex;flex-direction:column;justify-content:center;gap:10px;padding:16px 18px}
+.kh .km-num{color:#fff;font-size:22px;line-height:1.2;font-weight:700}
+.kh .km-chips{display:flex;flex-wrap:wrap;gap:6px}
+.kh .km-chips span{font-size:12px;font-weight:600;background:#173F47;padding:3px 9px;border-radius:999px;opacity:0;transform:translateX(-8px);animation:km-up .4s calc(.6s + var(--d)) forwards}
+.kh .km-new{font-size:12px;color:#A3BDC1}
+@media (prefers-reduced-motion:reduce){.kh .km-line{animation:none;stroke-dashoffset:0}.kh .km-dot,.kh .km-pill,.kh .km-chips span{animation:none;opacity:1;transform:none}}
+@keyframes km-draw{to{stroke-dashoffset:0}}
+@keyframes km-in{to{opacity:1}}
+@keyframes km-up{to{opacity:1;transform:none}}
+html[data-kebs-theme="dark"] .kh .k-dark-only{display:inline}
+html[data-kebs-theme="dark"] .kh .k-light-only{display:none}
+</style>
+<div class="kebs-nav-wrap" style="position: sticky; top: 0px; z-index: 100;"><div class="kh"><aside aria-label="Announcement" style="display: block; background: rgb(6, 36, 40); color: rgb(232, 241, 242);"><div class="k-wrap" style="display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 40px; font-size: 14px; flex-wrap: wrap;"><span style="display: inline-flex; align-items: center; height: 22px; padding: 0px 8px; border-radius: 4px; background: rgb(20, 68, 63); color: rgb(95, 212, 193); font-weight: 600; font-size: 12px;">New</span><span class="k-ann-text">Find the revenue your firm loses before it reaches an invoice.</span><a href="/revenue-leakage-assessment/" class="k-link" style="min-height: 40px; color: rgb(95, 212, 193); font-size: 14px;">Take the 4-minute assessment →</a></div></aside><header style="position: relative; z-index: 100; background: var(--kd-header, rgba(255,255,255,.92)); backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--kd-border, #E1EAEB);"><div class="k-wrap" style="display: flex; align-items: center; gap: 32px; height: 72px;"><a href="/" aria-label="KEBS.AI home" style="display: inline-flex; align-items: center;"><img class="k-light-only" src="/wp-content/uploads/kebs-assets/assets/kebs-logo.svg" alt="KEBS.AI" style="height: 30px; width: auto;"><img class="k-dark-only" src="/wp-content/uploads/kebs-assets/assets/kebs-logo-reversed.svg" alt="KEBS.AI" style="height: 30px; width: auto;"></a><nav class="k-nav k-hide-sm" aria-label="Main" style="display: flex; align-items: center; gap: 28px; font-size: 15px; flex-grow: 1;"><button type="button" data-menu="product" aria-expanded="false" aria-controls="menu-product" style="all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--kd-text, #0C2026); font-weight: 500; font-size: 15px;">Product<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="transition: transform 160ms;"><path d="M6 9l6 6 6-6"></path></svg></button><button type="button" data-menu="solutions" aria-expanded="false" aria-controls="menu-solutions" style="all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--kd-text, #0C2026); font-weight: 500; font-size: 15px;">Solutions<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="transition: transform 160ms;"><path d="M6 9l6 6 6-6"></path></svg></button><button type="button" data-menu="resources" aria-expanded="false" aria-controls="menu-resources" style="all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; min-height: 44px; color: var(--kd-text, #0C2026); font-weight: 500; font-size: 15px;">Resources<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="transition: transform 160ms;"><path d="M6 9l6 6 6-6"></path></svg></button><a href="/pricing/">Pricing</a><a href="/about/">Company</a></nav><div style="display: flex; align-items: center; gap: 12px; margin-left: auto;"><a href="https://id.kebs.app/start/" class="k-link k-hide-sm" style="color: var(--kd-text, #0C2026); padding: 0px 8px;">Start free trial</a><a href="/demo/" class="k-btn k-btn-primary" style="min-height: 42px; font-size: 15px; padding: 0px 18px;">Book a demo</a><button type="button" class="k-show-sm" data-menu="mobile" aria-expanded="false" aria-controls="menu-mobile" aria-label="Menu" style="all: unset; cursor: pointer; place-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 8px; color: var(--kd-text, #0C2026);"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div></div><div hidden="" data-panel="product" id="menu-product" style="position: absolute; left: 0px; right: 0px; top: 72px; background: var(--kd-surface, #FFFFFF); border-bottom: 1px solid var(--kd-border, #E1EAEB); box-shadow: rgba(12, 32, 38, 0.12) 0px 24px 48px;"><div class="k-wrap k-2col" style="display: grid; grid-template-columns: minmax(0px, 8fr) minmax(0px, 4fr); gap: 32px; padding-top: 24px; padding-bottom: 28px;"><div class="k-2col" style="display: grid; grid-template-columns: minmax(0px, 2fr) minmax(0px, 1fr); gap: 8px 32px;"><div style="display: flex; flex-direction: column;"><p style="margin: 0px 12px 8px; font-size: 13px; font-weight: 600; color: var(--kd-accent-text, #0B6A5E);">Modules</p><div class="k-2col" style="display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 2px 24px;"><a href="/crm/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">CRM</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Pipeline, quotes, and approvals</span></a><a href="/expenses/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Expenses</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Claims checked and billed</span></a><a href="/resource-management/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Resource management</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Bench, demand, and bookings</span></a><a href="/financials/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Project financials</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Margin, revenue, and invoicing</span></a><a href="/projects/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Project management</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Plans, milestones, and delivery</span></a><a href="/kais/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Kaïs</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">The AI analyst in every module</span></a><a href="/timesheets/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Timesheets</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Time from each allocation</span></a><a href="/kais/agents/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Kaïs AI agents</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Specialists that prepare the work</span></a></div></div><div style="display: flex; flex-direction: column; padding-left: 24px; border-left: 1px solid var(--kd-border, #E1EAEB);"><p style="margin: 0px 12px 8px; font-size: 13px; font-weight: 600; color: var(--kd-accent-text, #0B6A5E);">Platform</p><div style="display: flex; flex-direction: column; gap: 2px;"><a href="/platform/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Platform overview</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Quote to billed revenue</span></a><a href="/integrations/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Integrations</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">CRM, accounting, and payments</span></a><a href="/work-apps/" class="k-mi" style="display: flex; flex-direction: column; justify-content: center; gap: 2px; min-height: 48px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026); white-space: nowrap;">Work apps</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266); white-space: nowrap;">Approvals, CTAs, and admin</span></a></div></div></div><a href="https://www.youtube.com/watch?v=-DhIdCtfUG8" data-kh-video="-DhIdCtfUG8" aria-haspopup="dialog" class="k-card" style="display: flex; flex-direction: column; align-self: start; margin-top: 4px; border-radius: 16px; overflow: hidden; background: var(--kd-ink, #0C2026); text-decoration: none;"><video class="km-vid" loop="" playsinline="" preload="none" poster="/wp-content/uploads/kebs-assets/uploads/nav/deal-to-billed-revenue-poster.webp" aria-hidden="true" width="640" height="360" style="display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: rgb(17, 48, 56);" muted=""><source src="/wp-content/uploads/kebs-assets/uploads/nav/deal-to-billed-revenue.webm" type="video/webm"></video><span style="display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px;"><span style="font-size: 13px; font-weight: 600; color: rgb(95, 212, 193);">Product tour</span><span style="font-size: 18px; line-height: 1.3; font-weight: 700; color: rgb(255, 255, 255);">From signed deal to billed revenue</span><span style="font-size: 14px; font-weight: 600; color: rgb(95, 212, 193);">See the product tour →</span></span></a></div></div><div hidden="" data-panel="solutions" id="menu-solutions" style="position: absolute; left: 0px; right: 0px; top: 72px; background: var(--kd-surface, #FFFFFF); border-bottom: 1px solid var(--kd-border, #E1EAEB); box-shadow: rgba(12, 32, 38, 0.12) 0px 24px 48px;"><div class="k-wrap k-2col" style="display: grid; grid-template-columns: minmax(0px, 8fr) minmax(0px, 4fr); gap: 32px; padding-top: 24px; padding-bottom: 28px;"><div class="k-2col" style="display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 8px 24px;"><div style="display: flex; flex-direction: column; gap: 2px;"><p style="margin: 0px 12px 6px; font-size: 13px; font-weight: 600; color: var(--kd-accent-text, #0B6A5E);">By role</p><a href="/solutions/leadership/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Leadership</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">For CEOs, CFOs, and COOs</span></a><a href="/solutions/operations/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Operations</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">For PS operations and PMO</span></a><a href="/solutions/project-management/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Project management</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">For delivery managers</span></a><a href="/solutions/resource-management/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Resource management</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">For resource managers</span></a><a href="/solutions/finance/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Finance</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">For finance and commercial teams</span></a></div><div style="display: flex; flex-direction: column; gap: 2px;"><p style="margin: 0px 12px 6px; font-size: 13px; font-weight: 600; color: var(--kd-accent-text, #0B6A5E);">By industry</p><a href="/industries/it-services/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">IT services</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Staffing-heavy delivery</span></a><a href="/industries/consulting/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Consulting</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Engagements and retainers</span></a><a href="/industries/digital-services/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Digital services</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Agile and mixed models</span></a><a href="/industries/engineering/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Engineering</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Milestone-based projects</span></a></div></div><a href="/kais/" class="k-card" style="display: flex; flex-direction: column; align-self: start; margin-top: 4px; border-radius: 16px; overflow: hidden; background: var(--kd-ink, #0C2026); text-decoration: none;"><span class="km-stage" aria-hidden="true"><svg viewBox="0 0 320 180" preserveAspectRatio="none"><line x1="20" y1="118" x2="300" y2="118" class="km-plan"></line><polyline class="km-line" points="20,140 70,126 115,118 160,100 205,78 250,60 300,44"></polyline><circle class="km-dot" cx="300" cy="44" r="5"></circle></svg><span class="km-big">$3.42M <small>revenue at risk</small></span><span class="km-pill">Kaïs: 3 projects drive 72% of the rise</span></span><span style="display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px;"><span style="font-size: 13px; font-weight: 600; color: rgb(95, 212, 193);">Kaïs</span><span style="font-size: 18px; line-height: 1.3; font-weight: 700; color: rgb(255, 255, 255);">See why each number changed and what to do next</span><span style="font-size: 14px; font-weight: 600; color: rgb(95, 212, 193);">Explore Kaïs →</span></span></a></div></div><div hidden="" data-panel="resources" id="menu-resources" style="position: absolute; left: 0px; right: 0px; top: 72px; background: var(--kd-surface, #FFFFFF); border-bottom: 1px solid var(--kd-border, #E1EAEB); box-shadow: rgba(12, 32, 38, 0.12) 0px 24px 48px;"><div class="k-wrap k-2col" style="display: grid; grid-template-columns: minmax(0px, 8fr) minmax(0px, 4fr); gap: 32px; padding-top: 24px; padding-bottom: 28px;"><div class="k-2col" style="display: grid; grid-template-columns: repeat(2, minmax(0px, 1fr)); gap: 8px 24px;"><div style="display: flex; flex-direction: column; gap: 2px;"><p style="margin: 0px 12px 6px; font-size: 13px; font-weight: 600; color: var(--kd-accent-text, #0B6A5E);">Learn</p><a href="/blogs/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Blogs</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Insights for services teams</span></a><a href="/podcast/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Podcast</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">PSA Decoded</span></a><a href="/customer-stories/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Customer stories</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">How firms run on KEBS.AI</span></a></div><div style="display: flex; flex-direction: column; gap: 2px;"><p style="margin: 0px 12px 6px; font-size: 13px; font-weight: 600; color: var(--kd-accent-text, #0B6A5E);">Tools and help</p><a href="/revenue-leakage-assessment/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Revenue leakage assessment</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Find your leakage number</span></a><a href="/help-center/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Help Center</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Guides, settings, and reports</span></a><a href="/trust-center/" class="k-mi" style="display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border-radius: 8px; text-decoration: none;"><span style="font-weight: 600; color: var(--kd-text, #0C2026);">Trust Center</span><span style="font-size: 13px; line-height: 1.4; color: var(--kd-text-2, #4D6266);">Security and compliance</span></a></div></div><a href="/blogs/" class="k-card" style="display: flex; flex-direction: column; align-self: start; margin-top: 4px; border-radius: 16px; overflow: hidden; background: var(--kd-ink, #0C2026); text-decoration: none;"><span class="km-stage km-c" aria-hidden="true"><span class="km-num">Articles for services leaders</span><span class="km-chips"><span style="--d: 0s; color: rgb(255, 181, 158);">AI-first PSA</span><span style="--d: .25s; color: rgb(156, 197, 238);">Revenue and finance</span><span style="--d: .5s; color: rgb(111, 209, 195);">Project delivery</span></span><span class="km-new">New: The future of PSA</span></span><span style="display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 20px;"><span style="font-size: 13px; font-weight: 600; color: rgb(95, 212, 193);">From the blog</span><span style="font-size: 18px; line-height: 1.3; font-weight: 700; color: rgb(255, 255, 255);">The KEBS.AI blog</span><span style="font-size: 14px; font-weight: 600; color: rgb(95, 212, 193);">Browse all articles →</span></span></a></div></div><div hidden="" data-panel="mobile" id="menu-mobile" class="k-show-sm" style="position: absolute; left: 0px; right: 0px; top: 72px; flex-direction: column; gap: 20px; max-height: calc(100dvh - 72px); overflow-y: auto; overscroll-behavior: contain; padding: 20px; box-sizing: border-box; background: var(--kd-surface, #FFFFFF); border-bottom: 1px solid var(--kd-border, #E1EAEB); box-shadow: rgba(12, 32, 38, 0.12) 0px 24px 48px;"><div style="display: flex; flex-direction: column;"><button type="button" class="kh-acc" aria-expanded="false" aria-controls="kh-m-product">Product<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button><div id="kh-m-product" class="kh-accp" hidden=""><a href="/crm/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">CRM</a><a href="/expenses/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Expenses</a><a href="/resource-management/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Resource management</a><a href="/financials/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Project financials</a><a href="/projects/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Project management</a><a href="/kais/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Kaïs</a><a href="/timesheets/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Timesheets</a><a href="/kais/agents/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Kaïs AI agents</a><a href="/platform/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Platform overview</a><a href="/integrations/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Integrations</a><a href="/work-apps/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Work apps</a></div></div><div style="display: flex; flex-direction: column;"><button type="button" class="kh-acc" aria-expanded="false" aria-controls="kh-m-solutions">Solutions<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button><div id="kh-m-solutions" class="kh-accp" hidden=""><a href="/solutions/leadership/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Leadership</a><a href="/solutions/operations/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Operations</a><a href="/solutions/project-management/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Project management</a><a href="/solutions/resource-management/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Resource management</a><a href="/solutions/finance/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Finance</a><a href="/industries/it-services/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">IT services</a><a href="/industries/consulting/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Consulting</a><a href="/industries/digital-services/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Digital services</a><a href="/industries/engineering/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Engineering</a></div></div><div style="display: flex; flex-direction: column;"><button type="button" class="kh-acc" aria-expanded="false" aria-controls="kh-m-resources">Resources<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg></button><div id="kh-m-resources" class="kh-accp" hidden=""><a href="/blogs/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Blogs</a><a href="/podcast/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Podcast</a><a href="/customer-stories/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Customer stories</a><a href="/revenue-leakage-assessment/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Revenue leakage assessment</a><a href="/help-center/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Help Center</a><a href="/trust-center/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Trust Center</a></div></div><div style="display: flex; flex-direction: column; border-top: 1px solid var(--kd-border, #E1EAEB); padding-top: 12px;"><a href="/pricing/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Pricing</a><a href="/about/" style="display: flex; align-items: center; min-height: 44px; padding: 0px 4px; color: var(--kd-text, #0C2026); text-decoration: none; font-weight: 500;">Company</a></div><div style="display: flex; flex-direction: column; gap: 10px;"><a href="/demo/" class="k-btn k-btn-primary">Book a demo</a><a href="https://id.kebs.app/start/" class="k-btn" style="color: var(--kd-text, #0C2026); box-shadow: inset 0 0 0 1px var(--kd-control, #6B8387);">Start free trial</a></div></div></header><div class="kh-scrim" aria-hidden="true" hidden=""></div></div></div>
+<script>(function(){function go(){if(!window.React)window.React={createRef:function(){return{current:null}},createElement:function(){return null},Fragment:'div'};if(!window.DCLogic)window.DCLogic=class{constructor(p){this.props=p||{};this.state={}}setState(u,cb){if(typeof u==='function')u=u(this.state,this.props);if(u)Object.assign(this.state,u);if(cb)cb()}forceUpdate(){}};
+class Component extends DCLogic {
+  // Colors every "Kaïs" on the page with the CSS Custom Highlight API (no text is rewrapped). An occurrence is skipped when its
+  // background would make the colors hard to read, for example white text on a teal button.
+  kaisPaint = () => {
+    // V7 shows Kaïs in the surrounding text color, so the per-letter colors are off. Coloring clipped the dots of the ï in tight headings.
+    if (window.CSS && CSS.highlights) CSS.highlights.clear();
+    return;
+    if (!(window.CSS && CSS.highlights && window.Highlight)) return;
+    const LIGHT = ['#C9381F', '#C3461A', '#B95213', '#A65A08'], DARK = ['#F59A7E', '#F7AA72', '#F8BA66', '#F9C85C'];
+    const lum = hex => { const v = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16) / 255).map(c => c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+    const lumRGB = ([r, g, b]) => { const v = [r, g, b].map(c => c / 255).map(c => c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+    const ratio = (a, b) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+    const LL = LIGHT.map(lum), DL = DARK.map(lum);
+    const bgOf = el => { for (let e = el; e && e.nodeType === 1; e = e.parentElement) { const cs = getComputedStyle(e); if (cs.backgroundImage && cs.backgroundImage !== 'none' && !/gradient/.test(cs.backgroundImage)) return null; const m = cs.backgroundColor.match(/[\d.]+/g); if (m && (m[3] === undefined || +m[3] > 0.5)) return lumRGB(m.slice(0, 3).map(Number)); } return 1; };
+    const sets = {}; const add = (k, node, i) => { const r = new Range(); r.setStart(node, i); r.setEnd(node, i + 1); (sets[k] = sets[k] || new Highlight()).add(r); };
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode: n => n.nodeValue.indexOf('Kaïs') > -1 && n.parentElement && !n.parentElement.closest('script,style,textarea,[data-kw-skip]') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT });
+    let n; while ((n = w.nextNode())) {
+      const el = n.parentElement, cs = getComputedStyle(el), m = cs.color.match(/[\d.]+/g);
+      const textL = m ? lumRGB(m.slice(0, 3).map(Number)) : 0, bg = bgOf(el);
+      const onDark = bg === null ? textL > 0.4 : bg < 0.18;
+      const set = onDark ? 'd' : 'l', lums = onDark ? DL : LL;
+      const size = parseFloat(cs.fontSize), large = size >= 24 || (size >= 18.6 && +cs.fontWeight >= 700), need = large ? 3 : 4.5;
+      if (bg !== null && lums.some(x => ratio(x, bg) < need)) continue;
+      const b = +cs.fontWeight >= 600 ? '' : 'b';
+      let i = -1; while ((i = n.nodeValue.indexOf('Kaïs', i + 1)) > -1) for (let k = 0; k < 4; k++) add('kais-' + set + k + b, n, i + k);
+    }
+    ['l', 'd'].forEach(s => [0, 1, 2, 3].forEach(k => ['', 'b'].forEach(b => { const key = 'kais-' + s + k + b; if (sets[key]) CSS.highlights.set(key, sets[key]); else CSS.highlights.delete(key); })));
+  };
+  kaisSched = () => { if (this.kaisRaf) return; this.kaisRaf = requestAnimationFrame(() => { this.kaisRaf = 0; this.kaisPaint(); }); };
+  state = { barOff: false };
+  hideBar = () => { try { localStorage.setItem('kebs-annc-rla', '1'); } catch (e) {} this.setState({ barOff: true }, () => this.syncHost()); };
+  syncHost = () => { const h = document.querySelector('dc-import[name="SiteNav"]'); if (h) h.style.top = this.state.barOff ? '0px' : '-40px'; };
+  componentDidUpdate() { this.syncHost(); }
+  // Dark theme: tokens cover most of the site. This pass also darkens light surfaces and lifts dark text that pages set
+  // with fixed colors, and it puts every value back when the light theme returns.
+  darkPass = () => {
+    const root = document.documentElement, dark = root.getAttribute('data-kebs-theme') === 'dark';
+    const rgb = s => { const m = (s || '').match(/[\d.]+/g); return m ? m.map(Number) : null; };
+    const lum = c => { const v = c.slice(0, 3).map(x => x / 255).map(x => x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4)); return 0.2126 * v[0] + 0.7152 * v[1] + 0.0722 * v[2]; };
+    const ratio = (a, b) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
+    if (!dark) { document.querySelectorAll('[data-kd]').forEach(el => { const o = JSON.parse(el.getAttribute('data-kd')); Object.keys(o).forEach(k => { if (o[k]) el.style.setProperty(k, o[k]); else el.style.removeProperty(k); }); el.removeAttribute('data-kd'); }); return; }
+    const SKIP = 'img,video,canvas,svg,picture,source,script,style,[data-keep-light],[data-keep-light] *,.k-marq li,.k-marq li *,[style*="kebsMarq"] li,[style*="kebsMarq"] li *';
+    const save = (el, k) => { const o = el.hasAttribute('data-kd') ? JSON.parse(el.getAttribute('data-kd')) : {}; if (!(k in o)) o[k] = el.style.getPropertyValue(k); el.setAttribute('data-kd', JSON.stringify(o)); };
+    const all = document.body.querySelectorAll('*');
+    for (const el of all) {
+      if (el.matches(SKIP) || (el.closest('svg') && el.tagName.toLowerCase() !== 'svg')) continue;
+      const cs = getComputedStyle(el), bg = rgb(cs.backgroundColor), bi = cs.backgroundImage;
+      if (bg && (bg[3] === undefined || bg[3] > 0.4) && lum(bg) > 0.6) { save(el, 'background-color'); el.style.setProperty('background-color', lum(bg) > 0.9 ? '#113038' : '#173F47', 'important'); }
+      if (bi && bi !== 'none' && /gradient/.test(bi) && !/url\(/.test(bi)) { const cols = (bi.match(/rgba?\([^)]*\)/g) || []).map(rgb).filter(c => c && (c[3] === undefined || c[3] > 0.4)); if (cols.length && cols.every(c => lum(c) > 0.6)) { save(el, 'background-image'); el.style.setProperty('background-image', 'none', 'important'); if (!(bg && bg[3] > 0.4)) { save(el, 'background-color'); el.style.setProperty('background-color', '#113038', 'important'); } } }
+      const bc = rgb(cs.borderTopColor); if (cs.borderTopStyle !== 'none' && parseFloat(cs.borderTopWidth) > 0 && bc && lum(bc) > 0.6) { save(el, 'border-color'); el.style.setProperty('border-color', '#1F454D', 'important'); }
+    }
+    for (const el of all) {
+      if (el.matches(SKIP) || el.closest('svg') || !el.childNodes.length) continue;
+      if (![...el.childNodes].some(n => n.nodeType === 3 && n.nodeValue.trim())) continue;
+      const cs = getComputedStyle(el), c = rgb(cs.color); if (!c) continue;
+      let b = null; for (let e = el; e && e.nodeType === 1; e = e.parentElement) { const s = getComputedStyle(e); const x = rgb((e.hasAttribute('data-kd') && e.style.getPropertyValue('background-color')) || s.backgroundColor); if (s.backgroundImage !== 'none' && /url\(|gradient/.test(s.backgroundImage) && !(x && x[3] > 0.4)) { b = null; break; } if (x && (x[3] === undefined || x[3] > 0.4)) { b = x; break; } }
+      if (!b) b = [12, 32, 38];
+      if (lum(b) < 0.2 && ratio(lum(c), lum(b)) < 4.5) { save(el, 'color'); const mix = c.slice(0, 3).map(v => Math.round(v + (255 - v) * 0.75)); el.style.setProperty('color', lum(c) < 0.05 ? '#E8F1F2' : 'rgb(' + mix.join(',') + ')', 'important'); }
+    }
+    for (const sv of document.body.querySelectorAll('svg')) {
+      if (sv.closest('[data-keep-light],.k-marq') || sv.parentElement.closest('svg')) continue;
+      if (!/currentColor/i.test(sv.outerHTML.slice(0, 4000))) continue;
+      const c = rgb(getComputedStyle(sv).color); if (!c) continue;
+      let b = null; for (let e = sv.parentElement; e && e.nodeType === 1; e = e.parentElement) { const x = rgb((e.hasAttribute('data-kd') && e.style.getPropertyValue('background-color')) || getComputedStyle(e).backgroundColor); if (x && (x[3] === undefined || x[3] > 0.4)) { b = x; break; } }
+      if (!b) b = [12, 32, 38];
+      if (lum(b) < 0.2 && ratio(lum(c), lum(b)) < 3) { save(sv, 'color'); const mix = c.slice(0, 3).map(v => Math.round(v + (255 - v) * 0.7)); sv.style.setProperty('color', lum(c) < 0.05 ? '#5FD4C1' : 'rgb(' + mix.join(',') + ')', 'important'); }
+    }
+  };
+  darkSched = () => { if (document.documentElement.getAttribute('data-kebs-theme') !== 'dark') return; clearTimeout(this.darkT); this.darkT = setTimeout(this.darkPass, 60); };
+  // The color theme follows the browser or operating-system setting (prefers-color-scheme). There is no manual switch.
+  themeInit = () => { const mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null; const set = () => { document.documentElement.setAttribute('data-kebs-theme', mq && mq.matches ? 'dark' : 'light'); this.darkPass(); }; try { localStorage.removeItem('kebs-theme'); } catch (e) {} document.documentElement.setAttribute('data-kebs-theme', mq && mq.matches ? 'dark' : 'light'); if (mq && !this.themeMq) { this.themeMq = mq; mq.addEventListener ? mq.addEventListener('change', set) : mq.addListener(set); } };
+  componentDidMount() {
+
+    // Product tour: open the video in a popup instead of leaving the page.
+    if (!window.__khVideo) { window.__khVideo = true;
+      const openVideo = (id, opener) => {
+        const old = document.getElementById('kh-vmodal'); if (old) old.remove();
+        const m = document.createElement('div'); m.id = 'kh-vmodal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-label', 'Product tour video');
+        m.style.cssText = 'position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:clamp(16px,4vw,48px);background:rgba(6,20,24,.86)';
+        const org = (location.origin && location.origin !== 'null') ? '&origin=' + encodeURIComponent(location.origin) : '';
+        m.innerHTML = '<div style="width:min(100%,1100px);background:#0C2026;border:1px solid #2A4F57;border-radius:16px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)">'
+          + '<div style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 20px;border-bottom:1px solid #2A4F57">'
+          + '<span style="font:600 15px/1.3 var(--font-body,inherit);color:#fff">Product tour <span style="font-weight:500;color:#A3BDC1">· From signed deal to billed revenue</span></span>'
+          + '<span style="display:flex;align-items:center;gap:6px"><a href="https://www.youtube.com/watch?v=' + id + '" target="_blank" rel="noopener" style="font:600 13px/1 var(--font-body,inherit);color:#5FD4C1;text-decoration:none;padding:12px 10px">Watch on YouTube ↗</a>'
+          + '<button type="button" data-close aria-label="Close video" style="width:40px;height:40px;border-radius:999px;border:1px solid #2A4F57;background:#173A42;color:#fff;cursor:pointer;display:grid;place-items:center;padding:0"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></span></div>'
+          + '<div style="position:relative;width:100%;aspect-ratio:16/9;max-height:calc(100vh - 160px);background:#000"><iframe src="https://www.youtube.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1' + org + '" title="KEBS.AI product tour" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div></div>';
+        document.body.appendChild(m); const prevOverflow = document.documentElement.style.overflow; document.documentElement.style.overflow = 'hidden';
+        const btn = m.querySelector('[data-close]'); btn.focus();
+        const close = () => { m.remove(); document.documentElement.style.overflow = prevOverflow; document.removeEventListener('keydown', onKey, true); if (opener && opener.focus) opener.focus(); };
+        const onKey = e => { if (e.key === 'Escape') { e.stopPropagation(); close(); } else if (e.key === 'Tab') { e.preventDefault(); const f = [...m.querySelectorAll('a,button')]; const k = f.indexOf(document.activeElement); f[(k + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus(); } };
+        document.addEventListener('keydown', onKey, true);
+        btn.addEventListener('click', close); m.addEventListener('click', e => { if (e.target === m) close(); });
+      };
+      document.addEventListener('click', e => {
+        const a = e.target.closest && e.target.closest('a[data-kh-video], a[href*="youtube.com/watch?v=-DhIdCtfUG8"]');
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+        e.preventDefault();
+        const esc = new KeyboardEvent('keydown', {key: 'Escape', bubbles: true}); document.dispatchEvent(esc);
+        openVideo(a.getAttribute('data-kh-video') || '-DhIdCtfUG8', a);
+      });
+    }
+    // Main navigation: V7 look, V5 behaviour. Select a menu to open it; while one is open, pointing at another switches to it.
+    // Arrow Down opens a menu and moves through its links, Escape closes it and returns focus, and a click outside or on the dimmed page closes it.
+    // On small screens, the menu button opens a list with collapsible sections, one open at a time.
+    const header = document.querySelector('.kh header');
+    if (header && !header.dataset.khReady) { header.dataset.khReady = '1';
+      const kh = header.parentElement, scrim = kh.querySelector('.kh-scrim');
+      const buttons = [...header.querySelectorAll('.k-nav [data-menu]')], mbtn = header.querySelector('[data-menu="mobile"]'), panel = n => header.querySelector('[data-panel="' + n + '"]');
+      let open = null;
+      const setScrim = () => { if (!scrim) return; scrim.hidden = !open; if (open) kh.style.setProperty('--kh-top', Math.round(header.getBoundingClientRect().bottom) + 'px'); };
+      const rmq = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const show = (n, focusFirst) => { buttons.forEach(b => { const k = b.getAttribute('data-menu'), on = k === n; b.setAttribute('aria-expanded', on ? 'true' : 'false'); const p = panel(k); if (p) { p.hidden = !on; p.querySelectorAll('video.km-vid').forEach(v => { if (on && !rmq) { const r = v.play(); if (r && r.catch) r.catch(() => {}); } else v.pause(); }); } }); open = n; setScrim();
+        if (n && focusFirst) setTimeout(() => { const f = panel(n) && panel(n).querySelector('a'); if (f) f.focus(); }, 0); };
+      const closeDesk = returnFocus => { const prev = open; show(null); if (returnFocus && prev) { const b = header.querySelector('.k-nav [data-menu="' + prev + '"]'); if (b) b.focus(); } };
+      const setMobile = on => { if (!mbtn) return; const p = panel('mobile'); mbtn.setAttribute('aria-expanded', on ? 'true' : 'false'); mbtn.setAttribute('aria-label', on ? 'Close menu' : 'Open menu'); if (p) p.hidden = !on;
+        const path = mbtn.querySelector('path'); if (path) path.setAttribute('d', on ? 'M6 6l12 12M18 6L6 18' : 'M4 7h16M4 12h16M4 17h16'); };
+      buttons.forEach(b => { const k = b.getAttribute('data-menu');
+        b.addEventListener('click', e => { e.stopPropagation(); show(open === k ? null : k); });
+        b.addEventListener('mouseenter', () => { if (open && open !== k) show(k); });
+        b.addEventListener('keydown', e => { if (e.key === 'ArrowDown') { e.preventDefault(); show(k, true); } }); });
+      ['product', 'solutions', 'resources'].forEach(k => { const p = panel(k); if (!p) return;
+        p.addEventListener('keydown', e => { if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return; const links = [...p.querySelectorAll('a')], i = links.indexOf(document.activeElement); if (i < 0) return; e.preventDefault(); links[e.key === 'ArrowDown' ? Math.min(i + 1, links.length - 1) : Math.max(i - 1, 0)].focus(); }); });
+      if (mbtn) mbtn.addEventListener('click', e => { e.stopPropagation(); closeDesk(); setMobile(mbtn.getAttribute('aria-expanded') !== 'true'); });
+      const accs = [...header.querySelectorAll('.kh-acc')];
+      accs.forEach(a => a.addEventListener('click', () => { const was = a.getAttribute('aria-expanded') === 'true'; accs.forEach(x => { x.setAttribute('aria-expanded', 'false'); const p = document.getElementById(x.getAttribute('aria-controls')); if (p) p.hidden = true; });
+        if (!was) { a.setAttribute('aria-expanded', 'true'); const p = document.getElementById(a.getAttribute('aria-controls')); if (p) p.hidden = false; } }));
+      header.querySelectorAll('[data-panel] a').forEach(l => l.addEventListener('click', () => { closeDesk(); setMobile(false); }));
+      if (scrim) scrim.addEventListener('mousedown', () => closeDesk());
+      this.khKey = e => { if (e.key !== 'Escape') return; if (mbtn && mbtn.getAttribute('aria-expanded') === 'true') { setMobile(false); mbtn.focus(); return; } if (open) closeDesk(true); };
+      this.khDown = e => { if (!header.contains(e.target)) closeDesk(); };
+      this.khResize = () => { if (window.innerWidth > 960) setMobile(false); else closeDesk(); };
+      document.addEventListener('keydown', this.khKey); document.addEventListener('mousedown', this.khDown); window.addEventListener('resize', this.khResize);
+      const cur = this.props.current || '';
+      const t = cur === 'pricing' ? header.querySelector('.k-nav a[href="/pricing/"]') : cur === 'company' ? header.querySelector('.k-nav a[href="/about/"]') : cur ? header.querySelector('.k-nav [data-menu="' + cur + '"]') : null;
+      if (t) { t.classList.add('is-current'); if (t.tagName === 'A') t.setAttribute('aria-current', 'page'); } }
+    this.themeInit(); this.themeMo = new MutationObserver(() => { this.darkSched(); }); this.themeMo.observe(document.body, { childList: true, subtree: true }); requestAnimationFrame(() => this.darkPass()); setTimeout(this.darkPass, 250); setTimeout(this.darkPass, 900); setTimeout(this.darkPass, 2500);
+    if (!window.__kaisPaint) { window.__kaisPaint = true; this.kaisOwner = true; this.kaisMo = new MutationObserver(this.kaisSched); this.kaisMo.observe(document.body, { childList: true, subtree: true, characterData: true }); window.addEventListener('resize', this.kaisSched); setTimeout(this.kaisPaint, 0); setTimeout(this.kaisPaint, 1200); }
+    this.syncHost();
+    let entered = false, timer = 0;
+    this.onMove = (e) => {
+      const trg = e.target.closest && e.target.closest('button.kebs-nav-trigger[aria-expanded]');
+      if (trg && trg.getAttribute('aria-expanded') === 'false' && !trg.closest('.kebs-mobilenav')) { trg.click(); entered = true; clearTimeout(timer); timer = 0; return; }
+      const hdr = document.querySelector('header.kebs-header.is-menu-open');
+      if (!hdr) { entered = false; clearTimeout(timer); return; }
+      const inside = e.target.closest && e.target.closest('.kebs-header__bar, .kebs-header__menuwrap');
+      if (inside) { entered = true; clearTimeout(timer); timer = 0; return; }
+      if (entered && !timer) timer = setTimeout(() => { timer = 0; entered = false; if (document.querySelector('header.kebs-header.is-menu-open')) document.dispatchEvent(new MouseEvent('mousedown', { bubbles: true })); }, 120);
+    };
+    document.addEventListener('mousemove', this.onMove, { passive: true });
+    // The mobile menu panel is fixed at the header height, but the announcement bar can push the header down. Start the panel at the header's real bottom edge.
+    this.fitMobile = () => { const m = document.querySelector('.kebs-mobilenav'), bar = document.querySelector('.kebs-header__bar'); if (m && bar) m.style.top = Math.max(0, Math.round(bar.getBoundingClientRect().bottom)) + 'px'; };
+    this.onTap = () => { requestAnimationFrame(() => { this.fitMobile(); requestAnimationFrame(this.fitMobile); }); };
+    document.addEventListener('click', this.onTap, true);
+    window.addEventListener('scroll', this.fitMobile, { passive: true }); window.addEventListener('resize', this.fitMobile);
+  }
+  componentWillUnmount() { if (this.themeMo) this.themeMo.disconnect(); if (this.kaisOwner) { window.__kaisPaint = false; if (this.kaisMo) this.kaisMo.disconnect(); window.removeEventListener('resize', this.kaisSched); } document.removeEventListener('mousemove', this.onMove); document.removeEventListener('click', this.onTap, true); window.removeEventListener('scroll', this.fitMobile); window.removeEventListener('resize', this.fitMobile); }
+  renderVals() {
+    const nav = {
+      menus: [
+        { key: 'product', label: 'Product',
+          columns: [
+            { heading: 'Modules', items: [
+              { label: 'CRM', description: 'Pipeline, quotes and approvals', href: '/crm/', icon: 'briefcase' },
+              { label: 'Expenses', description: 'Claims checked and billed', href: '/expenses/', icon: 'receipt' },
+              { label: 'Resource management', description: 'Bench, demand and bookings', href: '/resource-management/', icon: 'calendar-range' },
+              { label: 'Project financials', description: 'Margin, revenue and invoicing', href: '/financials/', icon: 'chart-pie' },
+              { label: 'Project management', description: 'Plans, milestones and delivery', href: '/projects/', icon: 'folder-kanban' },
+              { label: 'Kaïs', description: 'The AI analyst in every module', href: '/kais/', icon: 'sparkles' },
+              { label: 'Timesheets', description: 'Time from each allocation', href: '/timesheets/', icon: 'clock' },
+              { label: 'Kaïs AI agents', description: 'Specialists that prepare the work', href: '/kais/agents/', icon: 'bot' } ] },
+            { heading: 'Platform', items: [
+              { label: 'Platform overview', description: 'Quote to billed revenue', href: '/platform/', icon: 'layers' },
+              { label: 'Integrations', description: 'CRM, accounting and payments', href: '/integrations/', icon: 'plug' },
+              { label: 'Work apps', description: 'Approvals, CTAs and admin', href: '/work-apps/', icon: 'layout-dashboard' } ] }
+          ],
+          featured: { eyebrow: 'Product tour', title: 'From signed deal to billed revenue', description: '', href: 'https://www.youtube.com/watch?v=-DhIdCtfUG8', cta: 'See the product tour' } },
+        { key: 'solutions', label: 'Solutions',
+          columns: [
+            { heading: 'By role', items: [
+              { label: 'Leadership', description: 'For CEOs, CFOs and COOs', href: '/solutions/leadership/', icon: 'chart-no-axes-combined' },
+              { label: 'Operations', description: 'For PS operations and PMO', href: '/solutions/operations/', icon: 'workflow' },
+              { label: 'Project management', description: 'For delivery managers', href: '/solutions/project-management/', icon: 'clipboard-check' },
+              { label: 'Resource management', description: 'For resource managers', href: '/solutions/resource-management/', icon: 'users' },
+              { label: 'Finance', description: 'For finance and commercial teams', href: '/solutions/finance/', icon: 'chart-column' } ] },
+            { heading: 'By industry', items: [
+              { label: 'IT services', description: 'Staffing-heavy delivery', href: '/industries/it-services/', icon: 'server' },
+              { label: 'Consulting', description: 'Engagements and retainers', href: '/industries/consulting/', icon: 'briefcase' },
+              { label: 'Digital services', description: 'Agile and mixed models', href: '/industries/digital-services/', icon: 'layers' },
+              { label: 'Engineering', description: 'Milestone-based projects', href: '/industries/engineering/', icon: 'compass' } ] }
+          ],
+          featured: { eyebrow: 'Kaïs', title: 'See why each number changed and what to do next', description: '', href: '/kais/', cta: 'Explore Kaïs' } },
+        { key: 'resources', label: 'Resources',
+          columns: [
+            { heading: 'Learn', items: [
+              { label: 'Blogs', description: 'Insights for services teams', href: '/blogs/', icon: 'book-open' },
+              { label: 'Podcast', description: 'PSA Decoded', href: '/podcast/', icon: 'mic' },
+              { label: 'Customer stories', description: 'How firms run on KEBS.AI', href: '/customer-stories/', icon: 'users' } ] },
+            { heading: 'Tools and help', items: [
+              { label: 'Revenue leakage assessment', description: 'Find your leakage number', href: '/revenue-leakage-assessment/', icon: 'gauge' },
+              { label: 'Help Center', description: 'Guides, settings and reports', href: '/help-center/', icon: 'life-buoy' },
+              { label: 'Trust Center', description: 'Security and compliance', href: '/trust-center/', icon: 'shield-check' } ] }
+          ],
+          featured: { eyebrow: 'From the blog', title: 'The KEBS.AI blog', description: '', href: '/blogs/', cta: 'Browse all articles' } }
+      ],
+      links: [ { label: 'Pricing', href: '/pricing/' }, { label: 'Company', href: '/about/' } ],
+      signIn: { label: 'Start free trial', href: 'https://id.kebs.app/start/' },
+      cta: { label: 'Book a demo', href: '/demo/' }
+    };
+    return { nav, current: this.props.current ?? '', showBar: !this.state.barOff, hideBar: this.hideBar };
+  }
+}
+
+;var m=document.querySelector('[data-kebs-current]');var pr=Object.assign({},{"current": ""},{current:m?m.getAttribute('data-kebs-current'):''});try{var c=new Component(pr);c.props=pr;if(c.componentDidMount)c.componentDidMount()}catch(e){console.warn('kebs nav',e)}}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();</script>
+
+<main><!-- KEBS.AI page: help-center | URL: /help-center/ | Title: Help center: guides, settings and reports | KEBS.AI -->
+<link rel="stylesheet" href="/wp-content/uploads/kebs-assets/_ds/kebs-ai-marketing-web-design-system-e40eccc9-c3fb-4778-b964-f435c510a9d4/styles.css">
+<style>body{margin:0;background:var(--kebs-canvas);font-family:var(--font-body);color:var(--text-body)} a{color:var(--text-link)} a:hover{color:var(--text-link-hover)} html{scroll-padding-top:96px}
+  #hc-wait{max-width:1240px;margin:0 auto;padding:clamp(48px,7vw,104px) clamp(20px,5vw,72px);font:600 16px var(--font-body);color:var(--text-muted)}
+
+#hc .hc-wrap{padding-left:40px!important;padding-right:40px!important}@media (max-width:600px){#hc .hc-wrap{padding-left:20px!important;padding-right:20px!important}}
+#hc .hc-hero{background:radial-gradient(900px 500px at 85% -10%,rgba(60,196,174,.22),transparent 60%),radial-gradient(700px 420px at -10% 110%,rgba(232,69,44,.10),transparent 60%),#0C2026!important;border-bottom:0;color:#E8F1F2}
+#hc .hc-hero h1{color:#fff}
+#hc .hc-hero .hc-eyebrow{color:#5FD4C1}
+#hc .hc-hero .hc-lead,#hc .hc-hero .hc-hint{color:#A3BDC1}
+#hc .hc-hero .hc-search{background:#fff;border-color:transparent;box-shadow:0 20px 50px -24px rgba(0,0,0,.6)}
+#hc .hc-hero .hc-search:focus-within{box-shadow:0 0 0 3px rgba(60,196,174,.45)}
+#hc .hc-hero .hc-card{box-shadow:0 40px 90px -30px rgba(0,0,0,.65),0 0 0 1px rgba(255,255,255,.08);border-color:transparent}
+
+
+/* Audit fixes: dark page head on area and guide pages (same as the Help Center hero) */
+body #hc .hc-pagehead{background:radial-gradient(900px 500px at 85% -10%,rgba(60,196,174,.22),transparent 60%),radial-gradient(700px 420px at -10% 110%,rgba(232,69,44,.10),transparent 60%),#0C2026!important;border-bottom:0;color:#E8F1F2}
+body #hc .hc-pagehead h1{color:#FFFFFF}
+body #hc .hc-pagehead .hc-lead,body #hc .hc-pagehead .hc-path,body #hc .hc-pagehead .hc-crumbs,body #hc .hc-pagehead .hc-meta{color:#A3BDC1}
+body #hc .hc-pagehead .hc-crumbs a{color:#5FD4C1}
+body #hc .hc-pagehead .hc-path b{color:#FFFFFF}
+body #hc .hc-pagehead .hc-path .hc-i{color:#5FD4C1}
+body #hc .hc-pagehead .hc-pill{background:rgba(95,212,193,.14);color:#5FD4C1}
+body #hc .hc-pagehead .hc-chain a{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.16);color:#E8F1F2}
+body #hc .hc-pagehead .hc-chain a:hover{border-color:rgba(255,255,255,.4)}
+body #hc .hc-pagehead .hc-chain a[aria-current="page"]{background:#3CC4AE;border-color:#3CC4AE;color:#062428}
+body #hc .hc-pagehead--art h1{margin:0}
+body #hc .hc-pagehead--art .hc-meta{margin-top:16px}
+body #hc .hc-pagehead--art .hc-lead{margin-top:12px;max-width:52rem}
+/* Guide steps: action, then the result in a lighter color */
+body #hc .hc-steps .hc-act{color:var(--hc-strong)}
+body #hc .hc-steps .hc-act b{font-weight:600}
+body #hc .hc-steps .hc-res{color:var(--hc-muted)}
+/* Targets: at least 24 px, 44 px on touch screens */
+body #hc .hc-crumbs a,body #hc .hc-more a,body #hc .hc-table td a{display:inline-flex;align-items:center;min-height:24px}
+@media (pointer:coarse){body #hc .hc-crumbs a,body #hc .hc-more a,body #hc .hc-table td a,body #hc .hc-art-nav a{min-height:44px}}
+/* Focus outline visible on dark surfaces */
+body #hc .hc-hero :focus-visible,body #hc .hc-pagehead :focus-visible,body #hc .hc-support :focus-visible{outline-color:#5FD4C1}
+html[data-kebs-theme="dark"] body #hc :focus-visible{outline-color:#5FD4C1}
+body #hc :focus-visible{border-radius:8px}
+/* Design-system tokens for colors, corner radius and small text */
+body #hc .hc-box--cause .hc-label .hc-i{color:var(--kebs-warning,#A75E00)}
+body #hc .hc-note .hc-i{color:var(--kebs-info,#3B5A61)}
+body #hc .hc-support{color:var(--text-on-dark-muted,#C9D8DB)}
+body #hc .hc-channel{background:var(--kebs-ink-raised,#173A42);border-color:var(--kebs-ink-line,#2A4F57);border-radius:var(--radius-card,14px)}
+body #hc .hc-btn--ink:hover{background:var(--kebs-ink-raised,#173A42)}
+body #hc .hc-search input::placeholder{color:var(--kebs-control-border,#7A9096)}
+body #hc .hc-area-ic,body #hc .hc-note,body #hc .hc-facts div{border-radius:var(--radius-card,14px)}
+body #hc .hc-results a,body #hc .hc-side-card .hc-search{border-radius:var(--radius-control,8px)}
+body #hc .hc-cat small,body #hc .hc-pill,body #hc .hc-stage-n,body #hc .hc-snag small,body #hc .hc-next small{font-size:var(--fs-caption,13px)}
+/* Setting groups collapse */
+body #hc .hc-catd{border-bottom:1px solid var(--hc-line)}
+body #hc .hc-catd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:52px;gap:12px}
+body #hc .hc-catd>summary::-webkit-details-marker{display:none}
+body #hc .hc-catd>summary .hc-cat{margin:0}
+body #hc .hc-catd>summary::after{content:"+";font:600 20px var(--font-body);color:var(--kebs-primary,#0D7A6E)}
+body #hc .hc-catd[open]>summary::after{content:"\2212"}
+body #hc .hc-catd>ul{margin-bottom:16px}
+</style>
+
+<i hidden data-kebs-current="resources"></i>
+<main><div id="hc"><section class="hc-pagehead hc-pagehead--art"><div class="hc-wrap"><nav class="hc-crumbs" aria-label="Breadcrumb"><a href="/help-center/">Help Center</a><span aria-hidden="true">/</span><a href="/help-center/sell/">CRM and quotes</a><span aria-hidden="true">/</span><span aria-current="page">Set it up</span></nav><h1 id="hc-h1" tabindex="-1">Activate Revenue Target</h1><p class="hc-meta"><span class="hc-pill">Setting</span>Account · Target</p><p class="hc-lead">Enable revenue target configuration and tracking at Account level</p></div></section><div class="hc-wrap hc-art-grid"><nav class="hc-art-nav" aria-label="CRM and quotes guides"><p class="hc-label">CRM and quotes</p><ul><li><a href="/help-center/sell/setting-1/" aria-current="page">Activate Revenue Target</a></li></ul></nav><article class="hc-article"><dl class="hc-facts"><div><dt>Applies to</dt><dd>Account</dd></div><div><dt>Options</dt><dd>(On/off switch)</dd></div><div><dt>Tenant can edit</dt><dd>Yes</dd></div><div><dt>Locks after it is set</dt><dd>No</dd></div><div><dt>Needs a reason to change</dt><dd>No</dd></div></dl><h2>Where to change it</h2><ol class="hc-steps"><li><span>Open Settings, then Admin settings, then Business conditions.</span></li><li><span>Open the Account tab and find “Activate Revenue Target” under Target.</span></li><li><span>Change the value, then select Save.</span></li></ol><div class="hc-helpful" data-guide="setting-1"><strong>Did this guide help?</strong><span class="hc-helpful-btns"><button class="hc-btn hc-btn--secondary" type="button" data-helpful="yes">Yes</button><button class="hc-btn hc-btn--secondary" type="button" data-helpful="no">No</button></span><a class="hc-btn hc-btn--ink" href="/help-center/sell/">All CRM and quotes guides</a></div></article></div><section class="hc-support" aria-labelledby="hc-support-h"><div class="hc-wrap hc-support-grid"><div><p class="hc-eyebrow hc-eyebrow--dark">Support</p><h2 id="hc-support-h">Still stuck? Talk to a person.</h2><p>Tell us what you were trying to do and what happened instead.</p></div><div class="hc-channels"><div class="hc-channel"><svg class="hc-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg><h3>Email support</h3><p>Add a screenshot if you can. It saves a round of questions.</p><a href="mailto:support@kebs.ai">support@kebs.ai</a></div><div class="hc-channel"><svg class="hc-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect width="8" height="4" x="8" y="2" rx="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg><h3>Raise a ticket</h3><p>Sign in to raise a ticket and follow its progress from Help inside KEBS.AI.</p><a href="https://id.kebs.app" target="_blank" rel="noopener noreferrer">Sign in to raise a ticket</a></div><div class="hc-channel"><svg class="hc-i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"></path><path d="M21 16v2a4 4 0 0 1-4 4h-5"></path></svg><h3>Not a customer yet?</h3><p>See KEBS.AI with your own questions, or try it on sample data.</p><a href="/demo/">Book a demo</a></div></div></div></section></div></main>
+
+<script>(function(){if(!window.React)window.React={createRef:function(){return{current:null}},createElement:function(){return null},Fragment:'div'};if(!window.DCLogic)window.DCLogic=class{constructor(p){this.props=p||{};this.state={}}setState(u,cb){if(typeof u==='function')u=u(this.state,this.props);if(u)Object.assign(this.state,u);if(cb)cb()}forceUpdate(){}};
+class Component extends DCLogic {
+  componentDidMount() {
+    const el = document.getElementById('hc'); if (!el) return;
+    if (window.KEBSHelp) { window.KEBSHelp.mount(el); return; }
+    const sc = document.createElement('script'); sc.src = '/wp-content/uploads/kebs-assets/help/hc.js';
+    sc.onerror = () => { const w = document.getElementById('hc-wait'); if (w) w.textContent = 'The Help Center could not load. Refresh the page, or email support@kebs.ai.'; };
+    document.body.appendChild(sc);
+  }
+  renderVals() { return {}; }
+}
+
+;try{var c=new Component({});c.props=Object.assign({},{});if(c.componentDidMount)c.componentDidMount()}catch(e){console.warn('kebs help-center',e)}})();</script>
+</main>
+<!-- KEBS.AI footer block. Add once to the site footer (or to the bottom of every page). -->
+<style>
+.k-foot{background:#062428;color:#A3BDC1;font-family:var(--font-body)}
+.k-foot .kf-wrap{max-width:1240px;margin:0 auto;box-sizing:border-box;padding:72px 40px 32px;display:flex;flex-direction:column;gap:48px}
+.k-foot-grid{display:grid;grid-template-columns:minmax(0,1.2fr) repeat(5,minmax(0,1fr));gap:28px;font-size:15px}
+.k-foot nav{display:flex;flex-direction:column;gap:2px}
+.k-foot .kf-h{margin:0 0 8px;font-size:13px;font-weight:600;color:#FFFFFF}
+.k-foot a{color:#A3BDC1;text-decoration:none;display:inline-flex;align-items:center;min-height:32px}
+.k-foot a:focus-visible{outline:2px solid #3CC4AE;outline-offset:2px}
+.k-foot a:hover{color:#FFFFFF}
+.k-foot .kf-right{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}.k-foot .kf-soc{display:flex;gap:8px}.k-foot .kf-soc a{width:32px;height:32px;min-height:0;box-sizing:border-box;border-radius:999px;border:1px solid #1F454D;justify-content:center;color:#A3BDC1;transition:color 160ms cubic-bezier(.22,1,.36,1),border-color 160ms cubic-bezier(.22,1,.36,1)}.k-foot .kf-soc a:hover{color:#FFFFFF;border-color:#FFFFFF}
+
+.k-foot .kf-bottom{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding-top:20px;border-top:1px solid #1F454D;font-size:13px}
+@media (max-width:1240px){.k-foot-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}.k-foot-grid>div:first-child{grid-column:1/-1}}
+@media (max-width:600px){.k-foot .kf-wrap{padding:56px 20px 32px}.k-foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+  </style>
+<footer class="k-foot"><div class="kf-wrap"><div class="k-foot-grid"><div style="display: flex; flex-direction: column; gap: 16px;"><a href="/" aria-label="KEBS.AI home" style="align-self: flex-start; min-height: 0px;"><img src="/wp-content/uploads/kebs-assets/assets/kebs-logo-reversed.svg" alt="KEBS.AI" style="height: 28px; width: auto; display: block;"></a><p style="margin: 0px; max-width: 22em; line-height: 1.6;">AI-native professional services automation for firms that sell, staff, deliver, and bill.</p><p style="margin: 0px; line-height: 1.6; font-size: 14px;"><a href="mailto:sales@kebs.ai" style="min-height: 0px; color: rgb(95, 212, 193);">sales@kebs.ai</a><br>Dallas, Texas, United States</p></div><nav aria-label="Product"><p class="kf-h">Product</p><a href="/crm/">CRM</a><a href="/resource-management/">Resource management</a><a href="/projects/">Project management</a><a href="/timesheets/">Timesheets</a><a href="/expenses/">Expenses</a><a href="/financials/">Project financials</a><a href="/kais/">Kaïs</a><a href="/kais/agents/">Kaïs AI agents</a><a href="/work-apps/">Work apps</a><a href="/integrations/">Integrations</a></nav><nav aria-label="Solutions"><p class="kf-h">Solutions</p><a href="/solutions/leadership/">Leadership</a><a href="/solutions/finance/">Finance</a><a href="/solutions/operations/">Operations</a><a href="/solutions/project-management/">Project management</a><a href="/solutions/resource-management/">Resource management</a></nav><nav aria-label="Industries"><p class="kf-h">Industries</p><a href="/industries/it-services/">IT services</a><a href="/industries/consulting/">Consulting</a><a href="/industries/digital-services/">Digital services</a><a href="/industries/engineering/">Engineering</a></nav><nav aria-label="Resources"><p class="kf-h">Resources</p><a href="/customer-stories/">Customer stories</a><a href="/blogs/">Blog</a><a href="/podcast/">Podcast</a><a href="/revenue-leakage-assessment/">Leakage assessment</a><a href="/help-center/">Help Center</a></nav><nav aria-label="Company"><p class="kf-h">Company</p><a href="/about/">About</a><a href="/trust-center/">Trust Center</a><a href="/contact/">Contact</a></nav></div><div class="kf-bottom"><span style="display: inline-flex; align-items: center; min-height: 32px;">© 2026 KEBSAI IT Private Limited</span><span class="kf-right"><span style="display: flex; gap: 24px;"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><a href="/security/">Security</a></span><span class="kf-soc"><a href="https://www.linkedin.com/company/kebs/" target="_blank" rel="noopener" aria-label="KEBS.AI on LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.6 4.78 6V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.95 1.32-1.95 2.7V21h-4z"></path></svg></a><a href="https://www.g2.com/products/kebs/reviews" target="_blank" rel="noopener" aria-label="KEBS.AI reviews on G2"><span style="font: 700 12px/1 var(--font-display); letter-spacing: -0.02em;">G2</span></a><a href="https://www.instagram.com/kebs.ai/" target="_blank" rel="noopener" aria-label="KEBS.AI on Instagram"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"></circle></svg></a><a href="https://www.youtube.com/@kebs_ai" target="_blank" rel="noopener" aria-label="KEBS.AI on YouTube"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.77-1.77C18.27 5 12 5 12 5s-6.27 0-7.83.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.77 1.77C5.73 19 12 19 12 19s6.27 0 7.83-.43a2.5 2.5 0 0 0 1.77-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8l5.5 3.2z"></path></svg></a></span></span></div></div></footer>
+<script>(function(){var s={};[].slice.call(document.querySelectorAll('script[type="application/ld+json"]')).forEach(function(e){var t=e.textContent.trim();if(s[t])e.remove();else s[t]=1})})();</script>
+
+</body>
+</html>
